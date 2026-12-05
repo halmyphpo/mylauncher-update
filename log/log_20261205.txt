@@ -1,0 +1,462 @@
+09:47:35 [LogHelper] Upload all log and delete
+09:47:45 [LocCtrl] START location + watchdog
+09:47:48 [LocCtrl] WATCHDOG silent=3114ms speed=0km/h — skip (not fast enough)
+09:47:49 [LocCtrl] WATCHDOG silent=4124ms speed=0km/h — skip (not fast enough)
+09:47:50 [LocCtrl] WATCHDOG silent=5135ms speed=0km/h — skip (not fast enough)
+09:47:51 [LocCtrl] WATCHDOG silent=6141ms speed=0km/h — skip (not fast enough)
+09:47:53 [LocCtrl] WATCHDOG silent=7546ms speed=0km/h — skip (not fast enough)
+09:47:54 [LocCtrl] WATCHDOG silent=8553ms speed=0km/h — skip (not fast enough)
+09:47:55 [LocCtrl] WATCHDOG silent=9555ms speed=0km/h — skip (not fast enough)
+09:47:56 [LocCtrl] WATCHDOG silent=10559ms speed=0km/h — skip (not fast enough)
+09:47:57 [LocCtrl] WATCHDOG silent=11563ms speed=0km/h — skip (not fast enough)
+09:47:58 [LocCtrl] WATCHDOG silent=12573ms speed=0km/h — skip (not fast enough)
+09:47:59 [LocCtrl] WATCHDOG silent=13589ms speed=0km/h — skip (not fast enough)
+09:48:00 [LocCtrl] WATCHDOG silent=14606ms speed=0km/h — skip (not fast enough)
+09:48:01 [LocCtrl] WATCHDOG silent=15624ms speed=0km/h — skip (not fast enough)
+09:48:02 [LocCtrl] WATCHDOG silent=16641ms speed=0km/h — skip (not fast enough)
+09:48:03 [LocCtrl] WATCHDOG silent=17661ms speed=0km/h — skip (not fast enough)
+09:48:04 [LocCtrl] WATCHDOG silent=18677ms speed=0km/h — skip (not fast enough)
+09:48:05 [LocCtrl] WATCHDOG silent=19695ms speed=0km/h — skip (not fast enough)
+09:48:06 [LocCtrl] WATCHDOG silent=20712ms speed=0km/h — skip (not fast enough)
+09:48:07 [LocCtrl] WATCHDOG silent=21728ms speed=0km/h — skip (not fast enough)
+09:48:08 [LocCtrl] WATCHDOG silent=22746ms speed=0km/h — skip (not fast enough)
+09:48:09 [LocCtrl] WATCHDOG silent=23765ms speed=0km/h — skip (not fast enough)
+09:48:10 [LocCtrl] WATCHDOG silent=24781ms speed=0km/h — skip (not fast enough)
+09:48:11 [LocCtrl] WATCHDOG silent=25799ms speed=0km/h — skip (not fast enough)
+09:48:12 [LocCtrl] WATCHDOG silent=26818ms speed=0km/h — skip (not fast enough)
+09:48:13 [LocCtrl] WATCHDOG silent=27834ms speed=0km/h — skip (not fast enough)
+09:48:14 [LocCtrl] WATCHDOG silent=28852ms speed=0km/h — skip (not fast enough)
+09:48:15 [LocCtrl] WATCHDOG silent=29871ms speed=0km/h — skip (not fast enough)
+09:48:16 [LocCtrl] WATCHDOG silent=30887ms speed=0km/h — skip (not fast enough)
+09:48:17 [LocCtrl] WATCHDOG silent=31904ms speed=0km/h — skip (not fast enough)
+09:48:18 [LocCtrl] WATCHDOG silent=32922ms speed=0km/h — skip (not fast enough)
+09:48:19 [LocCtrl] WATCHDOG silent=33940ms speed=0km/h — skip (not fast enough)
+09:48:20 [LocCtrl] WATCHDOG silent=34958ms speed=0km/h — skip (not fast enough)
+09:48:21 [LocCtrl] WATCHDOG silent=35975ms speed=0km/h — skip (not fast enough)
+09:48:22 [LocCtrl] WATCHDOG silent=36992ms speed=0km/h — skip (not fast enough)
+09:48:23 [LocCtrl] WATCHDOG silent=38017ms speed=0km/h — skip (not fast enough)
+09:48:24 [LocCtrl] WATCHDOG silent=39028ms speed=0km/h — skip (not fast enough)
+09:48:25 [LocCtrl] WATCHDOG silent=40061ms speed=0km/h — skip (not fast enough)
+09:48:26 [LocCtrl] WATCHDOG silent=41079ms speed=0km/h — skip (not fast enough)
+09:48:27 [LocCtrl] WATCHDOG silent=42096ms speed=0km/h — skip (not fast enough)
+09:48:28 [LocCtrl] WATCHDOG silent=43113ms speed=0km/h — skip (not fast enough)
+09:48:29 [LocCtrl] WATCHDOG silent=44132ms speed=0km/h — skip (not fast enough)
+09:48:30 [LocCtrl] WATCHDOG silent=45150ms speed=0km/h — skip (not fast enough)
+09:48:31 [LocCtrl] WATCHDOG silent=46166ms speed=0km/h — skip (not fast enough)
+09:48:32 [LocCtrl] WATCHDOG silent=47183ms speed=0km/h — skip (not fast enough)
+09:48:33 [LocCtrl] WATCHDOG silent=48202ms speed=0km/h — skip (not fast enough)
+09:48:34 [LocCtrl] WATCHDOG silent=49219ms speed=0km/h — skip (not fast enough)
+09:48:35 [LocCtrl] WATCHDOG silent=50236ms speed=0km/h — skip (not fast enough)
+09:48:36 [LocCtrl] WATCHDOG silent=51255ms speed=0km/h — skip (not fast enough)
+09:48:37 [LocCtrl] WATCHDOG silent=52272ms speed=0km/h — skip (not fast enough)
+09:48:38 [LocCtrl] WATCHDOG silent=53289ms speed=0km/h — skip (not fast enough)
+09:48:39 [LocCtrl] WATCHDOG silent=54307ms speed=0km/h — skip (not fast enough)
+09:48:41 [LocCtrl] WATCHDOG silent=55324ms speed=0km/h — skip (not fast enough)
+09:48:42 [LocCtrl] WATCHDOG silent=56342ms speed=0km/h — skip (not fast enough)
+09:48:43 [LocCtrl] WATCHDOG silent=57359ms speed=0km/h — skip (not fast enough)
+09:48:44 [LocCtrl] WATCHDOG silent=58377ms speed=0km/h — skip (not fast enough)
+09:48:45 [LocCtrl] WATCHDOG silent=59395ms speed=0km/h — skip (not fast enough)
+09:48:46 [LocCtrl] WATCHDOG silent=60412ms speed=0km/h — skip (not fast enough)
+09:48:47 [LocCtrl] WATCHDOG silent=61429ms speed=0km/h — skip (not fast enough)
+09:48:48 [LocCtrl] WATCHDOG silent=62449ms speed=0km/h — skip (not fast enough)
+09:48:49 [LocCtrl] WATCHDOG silent=63464ms speed=0km/h — skip (not fast enough)
+09:48:50 [LocCtrl] WATCHDOG silent=64482ms speed=0km/h — skip (not fast enough)
+09:48:51 [LocCtrl] WATCHDOG silent=65500ms speed=0km/h — skip (not fast enough)
+09:48:52 [LocCtrl] WATCHDOG silent=66518ms speed=0km/h — skip (not fast enough)
+09:48:53 [LocCtrl] WATCHDOG silent=67535ms speed=0km/h — skip (not fast enough)
+09:48:54 [LocCtrl] WATCHDOG silent=68554ms speed=0km/h — skip (not fast enough)
+09:48:55 [LocCtrl] WATCHDOG silent=69570ms speed=0km/h — skip (not fast enough)
+09:48:56 [LocCtrl] WATCHDOG silent=70588ms speed=0km/h — skip (not fast enough)
+09:48:57 [LocCtrl] WATCHDOG silent=71605ms speed=0km/h — skip (not fast enough)
+09:48:58 [LocCtrl] WATCHDOG silent=72624ms speed=0km/h — skip (not fast enough)
+09:48:59 [LocCtrl] WATCHDOG silent=73641ms speed=0km/h — skip (not fast enough)
+09:49:00 [LocCtrl] WATCHDOG silent=74659ms speed=0km/h — skip (not fast enough)
+09:49:01 [LocCtrl] WATCHDOG silent=75675ms speed=0km/h — skip (not fast enough)
+09:49:02 [LocCtrl] WATCHDOG silent=76692ms speed=0km/h — skip (not fast enough)
+09:49:03 [LocCtrl] WATCHDOG silent=77711ms speed=0km/h — skip (not fast enough)
+09:49:04 [LocCtrl] WATCHDOG silent=78728ms speed=0km/h — skip (not fast enough)
+09:49:05 [LocCtrl] WATCHDOG silent=79747ms speed=0km/h — skip (not fast enough)
+09:49:06 [LocCtrl] WATCHDOG silent=80764ms speed=0km/h — skip (not fast enough)
+09:49:07 [LocCtrl] WATCHDOG silent=81781ms speed=0km/h — skip (not fast enough)
+09:49:08 [LocCtrl] WATCHDOG silent=82799ms speed=0km/h — skip (not fast enough)
+09:49:09 [LocCtrl] WATCHDOG silent=83816ms speed=0km/h — skip (not fast enough)
+09:49:10 [LocCtrl] WATCHDOG silent=84833ms speed=0km/h — skip (not fast enough)
+10:20:17 [LocCtrl] WATCHDOG silent=1951437ms speed=0km/h — skip (not fast enough)
+10:20:18 [LocCtrl] WATCHDOG silent=1952453ms speed=0km/h — skip (not fast enough)
+10:20:19 [LocCtrl] WATCHDOG silent=1953465ms speed=0km/h — skip (not fast enough)
+10:20:20 [LocCtrl] WATCHDOG silent=1954471ms speed=0km/h — skip (not fast enough)
+10:20:21 [LocCtrl] WATCHDOG silent=1955489ms speed=0km/h — skip (not fast enough)
+10:20:22 [LocCtrl] WATCHDOG silent=1956507ms speed=0km/h — skip (not fast enough)
+10:20:23 [LocCtrl] WATCHDOG silent=1957525ms speed=0km/h — skip (not fast enough)
+10:20:24 [LocCtrl] WATCHDOG silent=1958546ms speed=0km/h — skip (not fast enough)
+10:20:25 [LocCtrl] WATCHDOG silent=1959560ms speed=0km/h — skip (not fast enough)
+10:20:26 [LocCtrl] WATCHDOG silent=1960587ms speed=0km/h — skip (not fast enough)
+10:20:27 [LocCtrl] WATCHDOG silent=1961598ms speed=0km/h — skip (not fast enough)
+10:20:28 [LocCtrl] WATCHDOG silent=1962613ms speed=0km/h — skip (not fast enough)
+10:20:29 [LocCtrl] WATCHDOG silent=1963630ms speed=0km/h — skip (not fast enough)
+10:20:30 [LocCtrl] WATCHDOG silent=1964649ms speed=0km/h — skip (not fast enough)
+10:20:31 [LocCtrl] WATCHDOG silent=1966027ms speed=0km/h — skip (not fast enough)
+10:20:32 [LocCtrl] WATCHDOG silent=1967045ms speed=0km/h — skip (not fast enough)
+10:20:33 [LocCtrl] WATCHDOG silent=1968063ms speed=0km/h — skip (not fast enough)
+10:20:34 [LocCtrl] WATCHDOG silent=1969079ms speed=0km/h — skip (not fast enough)
+10:20:35 [LocCtrl] WATCHDOG silent=1970096ms speed=0km/h — skip (not fast enough)
+10:20:36 [LocCtrl] WATCHDOG silent=1971115ms speed=0km/h — skip (not fast enough)
+10:20:37 [LocCtrl] WATCHDOG silent=1972131ms speed=0km/h — skip (not fast enough)
+10:20:38 [LocCtrl] WATCHDOG silent=1973151ms speed=0km/h — skip (not fast enough)
+10:20:39 [LocCtrl] WATCHDOG silent=1974167ms speed=0km/h — skip (not fast enough)
+10:20:40 [LocCtrl] WATCHDOG silent=1975184ms speed=0km/h — skip (not fast enough)
+10:20:41 [LocCtrl] WATCHDOG silent=1976202ms speed=0km/h — skip (not fast enough)
+10:20:42 [LocCtrl] WATCHDOG silent=1977219ms speed=0km/h — skip (not fast enough)
+10:20:43 [LocCtrl] #1 lat=34.406730 lon=132.438015 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=43m age=1585ms brg=213 | dPos=-1.0m dSpd=-1.00 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=0.0m lost=false
+10:20:43 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=634119m moving=true
+10:20:52 [LocCtrl] #2 lat=34.406137 lon=132.437361 raw=23.5km/h filt=3.5 good=23.5(prev=0.0) acc=6m age=104ms brg=226 | dPos=89.1m dSpd=6.52 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=89.1m lost=false
+10:20:52 [LocCtrl] ACTION=GPS_OK mapUpdate spd=4km/h total=634119m moving=true
+10:20:53 [LocCtrl] #3 lat=34.406072 lon=132.437277 raw=29.0km/h filt=7.3 good=29.0(prev=23.5) acc=5m age=61ms brg=227 | dPos=10.6m dSpd=1.52 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=10.6m lost=false
+10:20:53 [LocCtrl] ACTION=GPS_OK mapUpdate spd=7km/h total=634119m moving=true
+10:20:54 [LocCtrl] #4 lat=34.405956 lon=132.437116 raw=34.2km/h filt=11.4 good=34.2(prev=29.0) acc=5m age=30ms brg=228 | dPos=19.6m dSpd=1.46 posCh=true spdCh=true stale=0ms frozen=false fast=true drift=19.6m lost=false
+10:20:54 [LocCtrl] ACTION=GPS_OK mapUpdate spd=11km/h total=634139m moving=true
+10:20:55 [LocCtrl] #5 lat=34.405879 lon=132.437015 raw=36.9km/h filt=15.2 good=36.9(prev=34.2) acc=5m age=56ms brg=228 | dPos=12.7m dSpd=0.74 posCh=true spdCh=true stale=0ms frozen=false fast=true drift=12.7m lost=false
+10:20:55 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=634152m moving=true
+10:20:56 [LocCtrl] #6 lat=34.405801 lon=132.436910 raw=38.9km/h filt=18.7 good=38.9(prev=36.9) acc=5m age=66ms brg=228 | dPos=12.9m dSpd=0.57 posCh=true spdCh=true stale=0ms frozen=false fast=true drift=12.9m lost=false
+10:20:56 [LocCtrl] ACTION=GPS_OK mapUpdate spd=19km/h total=634165m moving=true
+10:20:57 [LocCtrl] #7 lat=34.405720 lon=132.436804 raw=40.6km/h filt=22.0 good=40.6(prev=38.9) acc=4m age=33ms brg=227 | dPos=13.3m dSpd=0.46 posCh=true spdCh=true stale=0ms frozen=false fast=true drift=13.3m lost=false
+10:20:57 [LocCtrl] ACTION=GPS_OK mapUpdate spd=22km/h total=634178m moving=true
+10:20:58 [LocCtrl] #8 lat=34.405636 lon=132.436701 raw=41.8km/h filt=25.0 good=41.8(prev=40.6) acc=4m age=45ms brg=227 | dPos=13.3m dSpd=0.34 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.3m lost=false
+10:20:58 [LocCtrl] ACTION=GPS_OK mapUpdate spd=25km/h total=634191m moving=true
+10:20:59 [LocCtrl] #9 lat=34.405551 lon=132.436596 raw=42.8km/h filt=27.7 good=42.8(prev=41.8) acc=4m age=275ms brg=227 | dPos=13.5m dSpd=0.27 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.5m lost=false
+10:20:59 [LocCtrl] ACTION=GPS_OK mapUpdate spd=28km/h total=634205m moving=true
+10:21:00 [LocCtrl] #10 lat=34.405467 lon=132.436496 raw=43.5km/h filt=30.0 good=43.5(prev=42.8) acc=4m age=39ms brg=227 | dPos=13.1m dSpd=0.21 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.1m lost=false
+10:21:00 [LocCtrl] ACTION=GPS_OK mapUpdate spd=30km/h total=634218m moving=true
+10:21:01 [LocCtrl] #11 lat=34.405385 lon=132.436392 raw=44.1km/h filt=32.1 good=44.1(prev=43.5) acc=4m age=50ms brg=226 | dPos=13.1m dSpd=0.15 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.1m lost=false
+10:21:01 [LocCtrl] ACTION=GPS_OK mapUpdate spd=32km/h total=634231m moving=true
+10:21:02 [LocCtrl] #12 lat=34.405302 lon=132.436290 raw=44.6km/h filt=34.0 good=44.6(prev=44.1) acc=4m age=42ms brg=226 | dPos=13.2m dSpd=0.14 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.2m lost=false
+10:21:02 [LocCtrl] ACTION=GPS_OK mapUpdate spd=34km/h total=634244m moving=true
+10:21:03 [LocCtrl] #13 lat=34.405221 lon=132.436188 raw=44.8km/h filt=35.6 good=44.8(prev=44.6) acc=4m age=55ms brg=226 | dPos=13.0m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.0m lost=false
+10:21:03 [LocCtrl] ACTION=GPS_OK mapUpdate spd=36km/h total=634257m moving=true
+10:21:04 [LocCtrl] #14 lat=34.405141 lon=132.436083 raw=45.3km/h filt=37.1 good=45.3(prev=44.8) acc=4m age=38ms brg=226 | dPos=13.2m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=13.2m lost=false
+10:21:04 [LocCtrl] ACTION=GPS_OK mapUpdate spd=37km/h total=634270m moving=true
+10:21:05 [LocCtrl] #15 lat=34.405049 lon=132.435978 raw=45.9km/h filt=38.4 good=45.9(prev=45.3) acc=3m age=53ms brg=226 | dPos=14.0m dSpd=0.18 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=14.0m lost=false
+10:21:05 [LocCtrl] ACTION=GPS_OK mapUpdate spd=38km/h total=634284m moving=true
+10:21:06 [LocCtrl] #16 lat=34.404974 lon=132.435874 raw=45.9km/h filt=39.5 good=45.9(prev=45.9) acc=3m age=41ms brg=226 | dPos=12.8m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.8m lost=false
+10:21:06 [LocCtrl] ACTION=GPS_OK mapUpdate spd=40km/h total=634297m moving=true
+10:21:07 [LocCtrl] #17 lat=34.404897 lon=132.435769 raw=45.7km/h filt=40.5 good=45.7(prev=45.9) acc=3m age=49ms brg=226 | dPos=12.8m dSpd=0.04 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.8m lost=false
+10:21:07 [LocCtrl] ACTION=GPS_OK mapUpdate spd=40km/h total=634310m moving=true
+10:21:08 [LocCtrl] #18 lat=34.404813 lon=132.435672 raw=45.8km/h filt=41.3 good=45.8(prev=45.7) acc=3m age=61ms brg=226 | dPos=12.9m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.9m lost=false
+10:21:08 [LocCtrl] ACTION=GPS_OK mapUpdate spd=41km/h total=634323m moving=true
+10:21:09 [LocCtrl] #19 lat=34.404730 lon=132.435583 raw=45.6km/h filt=41.9 good=45.6(prev=45.8) acc=3m age=40ms brg=225 | dPos=12.4m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.4m lost=false
+10:21:09 [LocCtrl] ACTION=GPS_OK mapUpdate spd=42km/h total=634335m moving=true
+10:21:10 [LocCtrl] #20 lat=34.404647 lon=132.435484 raw=45.6km/h filt=42.5 good=45.6(prev=45.6) acc=3m age=39ms brg=225 | dPos=12.9m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.9m lost=false
+10:21:10 [LocCtrl] ACTION=GPS_OK mapUpdate spd=42km/h total=634348m moving=true
+10:21:11 [LocCtrl] #21 lat=34.404562 lon=132.435389 raw=45.6km/h filt=42.9 good=45.6(prev=45.6) acc=3m age=25ms brg=224 | dPos=12.9m dSpd=0.00 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.9m lost=false
+10:21:11 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634361m moving=true
+10:21:12 [LocCtrl] #22 lat=34.404476 lon=132.435295 raw=45.6km/h filt=43.3 good=45.6(prev=45.6) acc=3m age=45ms brg=224 | dPos=12.9m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.9m lost=false
+10:21:12 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634374m moving=true
+10:21:13 [LocCtrl] #23 lat=34.404391 lon=132.435202 raw=45.4km/h filt=43.6 good=45.4(prev=45.6) acc=3m age=47ms brg=224 | dPos=12.7m dSpd=0.04 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.7m lost=false
+10:21:13 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634386m moving=true
+10:21:14 [LocCtrl] #24 lat=34.404306 lon=132.435113 raw=45.1km/h filt=43.9 good=45.1(prev=45.4) acc=3m age=43ms brg=223 | dPos=12.5m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.5m lost=false
+10:21:14 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634399m moving=true
+10:21:15 [LocCtrl] #25 lat=34.404222 lon=132.435027 raw=44.7km/h filt=44.0 good=44.7(prev=45.1) acc=2m age=32ms brg=223 | dPos=12.2m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.2m lost=false
+10:21:15 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634411m moving=true
+10:21:16 [LocCtrl] #26 lat=34.404138 lon=132.434945 raw=44.5km/h filt=44.1 good=44.5(prev=44.7) acc=2m age=38ms brg=222 | dPos=12.0m dSpd=0.06 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.0m lost=false
+10:21:16 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634423m moving=true
+10:21:17 [LocCtrl] #27 lat=34.404055 lon=132.434860 raw=44.2km/h filt=44.1 good=44.2(prev=44.5) acc=2m age=78ms brg=222 | dPos=12.1m dSpd=0.09 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.1m lost=false
+10:21:17 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634435m moving=true
+10:21:18 [LocCtrl] #28 lat=34.403965 lon=132.434779 raw=44.2km/h filt=44.1 good=44.2(prev=44.2) acc=2m age=35ms brg=221 | dPos=12.5m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.5m lost=false
+10:21:18 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634448m moving=true
+10:21:19 [LocCtrl] #29 lat=34.403875 lon=132.434699 raw=44.0km/h filt=44.1 good=44.0(prev=44.2) acc=2m age=48ms brg=221 | dPos=12.3m dSpd=0.04 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.3m lost=false
+10:21:19 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634460m moving=true
+10:21:20 [LocCtrl] #30 lat=34.403782 lon=132.434625 raw=43.9km/h filt=44.1 good=43.9(prev=44.0) acc=2m age=39ms brg=220 | dPos=12.4m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=12.4m lost=false
+10:21:20 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634472m moving=true
+10:21:21 [LocCtrl] #31 lat=34.403697 lon=132.434549 raw=43.5km/h filt=44.0 good=43.5(prev=43.9) acc=2m age=56ms brg=219 | dPos=11.7m dSpd=0.11 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.7m lost=false
+10:21:21 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634484m moving=true
+10:21:22 [LocCtrl] #32 lat=34.403612 lon=132.434477 raw=43.2km/h filt=43.9 good=43.2(prev=43.5) acc=2m age=63ms brg=219 | dPos=11.5m dSpd=0.09 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.5m lost=false
+10:21:22 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634496m moving=true
+10:21:23 [LocCtrl] #33 lat=34.403528 lon=132.434401 raw=42.9km/h filt=43.7 good=42.9(prev=43.2) acc=2m age=37ms brg=218 | dPos=11.6m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.6m lost=false
+10:21:23 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634507m moving=true
+10:21:24 [LocCtrl] #34 lat=34.403442 lon=132.434330 raw=42.6km/h filt=43.6 good=42.6(prev=42.9) acc=2m age=43ms brg=218 | dPos=11.5m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.5m lost=false
+10:21:24 [LocCtrl] ACTION=GPS_OK mapUpdate spd=44km/h total=634519m moving=true
+10:21:25 [LocCtrl] #35 lat=34.403356 lon=132.434262 raw=42.3km/h filt=43.4 good=42.3(prev=42.6) acc=2m age=30ms brg=217 | dPos=11.5m dSpd=0.09 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.5m lost=false
+10:21:25 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634530m moving=true
+10:21:26 [LocCtrl] #36 lat=34.403270 lon=132.434191 raw=42.2km/h filt=43.2 good=42.2(prev=42.3) acc=2m age=47ms brg=217 | dPos=11.5m dSpd=0.04 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.5m lost=false
+10:21:26 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634542m moving=true
+10:21:27 [LocCtrl] #37 lat=34.403187 lon=132.434117 raw=42.0km/h filt=43.0 good=42.0(prev=42.2) acc=2m age=35ms brg=217 | dPos=11.5m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.5m lost=false
+10:21:27 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634553m moving=true
+10:21:28 [LocCtrl] #38 lat=34.403105 lon=132.434043 raw=41.8km/h filt=42.8 good=41.8(prev=42.0) acc=2m age=45ms brg=217 | dPos=11.4m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.4m lost=false
+10:21:28 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634565m moving=true
+10:21:29 [LocCtrl] #39 lat=34.403024 lon=132.433969 raw=41.4km/h filt=42.6 good=41.4(prev=41.8) acc=2m age=41ms brg=217 | dPos=11.2m dSpd=0.11 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.2m lost=false
+10:21:29 [LocCtrl] ACTION=GPS_OK mapUpdate spd=43km/h total=634576m moving=true
+10:21:30 [LocCtrl] #40 lat=34.402944 lon=132.433895 raw=41.1km/h filt=42.4 good=41.1(prev=41.4) acc=2m age=37ms brg=217 | dPos=11.1m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.1m lost=false
+10:21:30 [LocCtrl] ACTION=GPS_OK mapUpdate spd=42km/h total=634587m moving=true
+10:21:31 [LocCtrl] #41 lat=34.402866 lon=132.433824 raw=40.7km/h filt=42.1 good=40.7(prev=41.1) acc=3m age=44ms brg=217 | dPos=10.9m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.9m lost=false
+10:21:31 [LocCtrl] ACTION=GPS_OK mapUpdate spd=42km/h total=634598m moving=true
+10:21:32 [LocCtrl] #42 lat=34.402786 lon=132.433754 raw=40.4km/h filt=41.9 good=40.4(prev=40.7) acc=3m age=45ms brg=217 | dPos=11.0m dSpd=0.09 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.0m lost=false
+10:21:32 [LocCtrl] ACTION=GPS_OK mapUpdate spd=42km/h total=634609m moving=true
+10:21:33 [LocCtrl] #43 lat=34.402706 lon=132.433687 raw=40.2km/h filt=41.6 good=40.2(prev=40.4) acc=3m age=42ms brg=216 | dPos=10.8m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.8m lost=false
+10:21:33 [LocCtrl] ACTION=GPS_OK mapUpdate spd=42km/h total=634620m moving=true
+10:21:34 [LocCtrl] #44 lat=34.402627 lon=132.433617 raw=40.0km/h filt=41.4 good=40.0(prev=40.2) acc=3m age=44ms brg=216 | dPos=10.9m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.9m lost=false
+10:21:34 [LocCtrl] ACTION=GPS_OK mapUpdate spd=41km/h total=634631m moving=true
+10:21:35 [LocCtrl] #45 lat=34.402548 lon=132.433549 raw=39.8km/h filt=41.1 good=39.8(prev=40.0) acc=3m age=46ms brg=216 | dPos=10.8m dSpd=0.06 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.8m lost=false
+10:21:35 [LocCtrl] ACTION=GPS_OK mapUpdate spd=41km/h total=634641m moving=true
+10:21:36 [LocCtrl] #46 lat=34.402462 lon=132.433483 raw=39.7km/h filt=40.9 good=39.7(prev=39.8) acc=3m age=37ms brg=216 | dPos=11.3m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.3m lost=false
+10:21:36 [LocCtrl] ACTION=GPS_OK mapUpdate spd=41km/h total=634653m moving=true
+10:21:37 [LocCtrl] #47 lat=34.402377 lon=132.433417 raw=39.7km/h filt=40.7 good=39.7(prev=39.7) acc=3m age=46ms brg=215 | dPos=11.2m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.2m lost=false
+10:21:37 [LocCtrl] ACTION=GPS_OK mapUpdate spd=41km/h total=634664m moving=true
+10:21:38 [LocCtrl] #48 lat=34.402290 lon=132.433353 raw=39.7km/h filt=40.6 good=39.7(prev=39.7) acc=3m age=60ms brg=215 | dPos=11.3m dSpd=0.00 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=11.3m lost=false
+10:21:38 [LocCtrl] ACTION=GPS_OK mapUpdate spd=41km/h total=634675m moving=true
+10:21:39 [LocCtrl] #49 lat=34.402208 lon=132.433296 raw=39.2km/h filt=40.4 good=39.2(prev=39.7) acc=3m age=43ms brg=214 | dPos=10.5m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.5m lost=false
+10:21:39 [LocCtrl] ACTION=GPS_OK mapUpdate spd=40km/h total=634685m moving=true
+10:21:40 [LocCtrl] #50 lat=34.402128 lon=132.433241 raw=38.7km/h filt=40.1 good=38.7(prev=39.2) acc=3m age=29ms brg=213 | dPos=10.2m dSpd=0.13 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.2m lost=false
+10:21:40 [LocCtrl] ACTION=GPS_OK mapUpdate spd=40km/h total=634696m moving=true
+10:21:41 [LocCtrl] #51 lat=34.402053 lon=132.433177 raw=38.3km/h filt=39.9 good=38.3(prev=38.7) acc=3m age=50ms brg=214 | dPos=10.2m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=10.2m lost=false
+10:21:41 [LocCtrl] ACTION=GPS_OK mapUpdate spd=40km/h total=634706m moving=true
+10:21:42 [LocCtrl] #52 lat=34.401987 lon=132.433127 raw=37.4km/h filt=39.5 good=37.4(prev=38.3) acc=3m age=35ms brg=213 | dPos=8.6m dSpd=0.25 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.6m lost=false
+10:21:42 [LocCtrl] ACTION=GPS_OK mapUpdate spd=39km/h total=634715m moving=true
+10:21:43 [LocCtrl] #53 lat=34.401920 lon=132.433083 raw=36.5km/h filt=39.0 good=36.5(prev=37.4) acc=3m age=45ms brg=213 | dPos=8.5m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.5m lost=false
+10:21:43 [LocCtrl] ACTION=GPS_OK mapUpdate spd=39km/h total=634723m moving=true
+10:21:44 [LocCtrl] #54 lat=34.401846 lon=132.433031 raw=36.2km/h filt=38.6 good=36.2(prev=36.5) acc=3m age=50ms brg=212 | dPos=9.5m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.5m lost=false
+10:21:44 [LocCtrl] ACTION=GPS_OK mapUpdate spd=39km/h total=634733m moving=true
+10:21:45 [LocCtrl] #55 lat=34.401771 lon=132.432974 raw=36.0km/h filt=38.2 good=36.0(prev=36.2) acc=3m age=29ms brg=212 | dPos=9.8m dSpd=0.06 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.8m lost=false
+10:21:45 [LocCtrl] ACTION=GPS_OK mapUpdate spd=38km/h total=634742m moving=true
+10:21:46 [LocCtrl] #56 lat=34.401698 lon=132.432918 raw=35.7km/h filt=37.9 good=35.7(prev=36.0) acc=3m age=43ms brg=212 | dPos=9.6m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.6m lost=false
+10:21:46 [LocCtrl] ACTION=GPS_OK mapUpdate spd=38km/h total=634752m moving=true
+10:21:47 [LocCtrl] #57 lat=34.401624 lon=132.432863 raw=35.5km/h filt=37.5 good=35.5(prev=35.7) acc=3m age=22ms brg=212 | dPos=9.6m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.6m lost=false
+10:21:47 [LocCtrl] ACTION=GPS_OK mapUpdate spd=38km/h total=634762m moving=true
+10:21:48 [LocCtrl] #58 lat=34.401551 lon=132.432810 raw=35.2km/h filt=37.2 good=35.2(prev=35.5) acc=3m age=41ms brg=212 | dPos=9.4m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.4m lost=false
+10:21:48 [LocCtrl] ACTION=GPS_OK mapUpdate spd=37km/h total=634771m moving=true
+10:21:49 [LocCtrl] #59 lat=34.401475 lon=132.432760 raw=35.0km/h filt=36.8 good=35.0(prev=35.2) acc=3m age=68ms brg=211 | dPos=9.6m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.6m lost=false
+10:21:49 [LocCtrl] ACTION=GPS_OK mapUpdate spd=37km/h total=634781m moving=true
+10:21:50 [LocCtrl] #60 lat=34.401403 lon=132.432713 raw=34.6km/h filt=36.5 good=34.6(prev=35.0) acc=3m age=37ms brg=211 | dPos=9.2m dSpd=0.09 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.2m lost=false
+10:21:50 [LocCtrl] ACTION=GPS_OK mapUpdate spd=36km/h total=634790m moving=true
+10:21:51 [LocCtrl] #61 lat=34.401331 lon=132.432665 raw=34.3km/h filt=36.2 good=34.3(prev=34.6) acc=3m age=30ms brg=211 | dPos=9.1m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.1m lost=false
+10:21:51 [LocCtrl] ACTION=GPS_OK mapUpdate spd=36km/h total=634799m moving=true
+10:21:52 [LocCtrl] #62 lat=34.401259 lon=132.432616 raw=34.0km/h filt=35.8 good=34.0(prev=34.3) acc=3m age=30ms brg=211 | dPos=9.1m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.1m lost=false
+10:21:52 [LocCtrl] ACTION=GPS_OK mapUpdate spd=36km/h total=634808m moving=true
+10:21:53 [LocCtrl] #63 lat=34.401188 lon=132.432566 raw=33.8km/h filt=35.5 good=33.8(prev=34.0) acc=3m age=44ms brg=210 | dPos=9.2m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.2m lost=false
+10:21:53 [LocCtrl] ACTION=GPS_OK mapUpdate spd=36km/h total=634817m moving=true
+10:21:54 [LocCtrl] #64 lat=34.401123 lon=132.432521 raw=33.2km/h filt=35.2 good=33.2(prev=33.8) acc=3m age=49ms brg=210 | dPos=8.3m dSpd=0.17 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.3m lost=false
+10:21:54 [LocCtrl] ACTION=GPS_OK mapUpdate spd=35km/h total=634826m moving=true
+10:21:55 [LocCtrl] #65 lat=34.401055 lon=132.432475 raw=32.8km/h filt=34.8 good=32.8(prev=33.2) acc=3m age=34ms brg=210 | dPos=8.6m dSpd=0.11 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.6m lost=false
+10:21:55 [LocCtrl] ACTION=GPS_OK mapUpdate spd=35km/h total=634834m moving=true
+10:21:56 [LocCtrl] #66 lat=34.400997 lon=132.432408 raw=32.5km/h filt=34.5 good=32.5(prev=32.8) acc=3m age=31ms brg=212 | dPos=8.9m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.9m lost=false
+10:21:56 [LocCtrl] ACTION=GPS_OK mapUpdate spd=34km/h total=634843m moving=true
+10:21:57 [LocCtrl] #67 lat=34.400933 lon=132.432358 raw=32.0km/h filt=34.1 good=32.0(prev=32.5) acc=3m age=60ms brg=211 | dPos=8.4m dSpd=0.14 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.4m lost=false
+10:21:57 [LocCtrl] ACTION=GPS_OK mapUpdate spd=34km/h total=634852m moving=true
+10:21:58 [LocCtrl] #68 lat=34.400869 lon=132.432313 raw=31.5km/h filt=33.7 good=31.5(prev=32.0) acc=3m age=53ms brg=211 | dPos=8.2m dSpd=0.13 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.2m lost=false
+10:21:58 [LocCtrl] ACTION=GPS_OK mapUpdate spd=34km/h total=634860m moving=true
+10:21:59 [LocCtrl] #69 lat=34.400805 lon=132.432268 raw=31.1km/h filt=33.3 good=31.1(prev=31.5) acc=3m age=43ms brg=211 | dPos=8.2m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.2m lost=false
+10:21:59 [LocCtrl] ACTION=GPS_OK mapUpdate spd=33km/h total=634868m moving=true
+10:22:00 [LocCtrl] #70 lat=34.400741 lon=132.432223 raw=30.9km/h filt=33.0 good=30.9(prev=31.1) acc=3m age=36ms brg=211 | dPos=8.3m dSpd=0.04 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.3m lost=false
+10:22:00 [LocCtrl] ACTION=GPS_OK mapUpdate spd=33km/h total=634876m moving=true
+10:22:01 [LocCtrl] #71 lat=34.400676 lon=132.432177 raw=30.7km/h filt=32.6 good=30.7(prev=30.9) acc=3m age=46ms brg=211 | dPos=8.3m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.3m lost=false
+10:22:01 [LocCtrl] ACTION=GPS_OK mapUpdate spd=33km/h total=634885m moving=true
+10:22:02 [LocCtrl] #72 lat=34.400613 lon=132.432133 raw=30.5km/h filt=32.3 good=30.5(prev=30.7) acc=3m age=21ms brg=211 | dPos=8.1m dSpd=0.06 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.1m lost=false
+10:22:02 [LocCtrl] ACTION=GPS_OK mapUpdate spd=32km/h total=634893m moving=true
+10:22:03 [LocCtrl] #73 lat=34.400551 lon=132.432088 raw=30.2km/h filt=32.0 good=30.2(prev=30.5) acc=3m age=29ms brg=211 | dPos=8.0m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.0m lost=false
+10:22:03 [LocCtrl] ACTION=GPS_OK mapUpdate spd=32km/h total=634901m moving=true
+10:22:04 [LocCtrl] #74 lat=34.400489 lon=132.432044 raw=29.9km/h filt=31.7 good=29.9(prev=30.2) acc=3m age=38ms brg=211 | dPos=7.9m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.9m lost=false
+10:22:04 [LocCtrl] ACTION=GPS_OK mapUpdate spd=32km/h total=634909m moving=true
+10:22:05 [LocCtrl] #75 lat=34.400427 lon=132.432002 raw=29.7km/h filt=31.4 good=29.7(prev=29.9) acc=3m age=39ms brg=210 | dPos=7.8m dSpd=0.06 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.8m lost=false
+10:22:05 [LocCtrl] ACTION=GPS_OK mapUpdate spd=31km/h total=634917m moving=true
+10:22:06 [LocCtrl] #76 lat=34.400367 lon=132.431962 raw=29.1km/h filt=31.0 good=29.1(prev=29.7) acc=3m age=25ms brg=210 | dPos=7.6m dSpd=0.16 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.6m lost=false
+10:22:06 [LocCtrl] ACTION=GPS_OK mapUpdate spd=31km/h total=634924m moving=true
+10:22:07 [LocCtrl] #77 lat=34.400310 lon=132.431923 raw=28.5km/h filt=30.6 good=28.5(prev=29.1) acc=3m age=45ms brg=210 | dPos=7.3m dSpd=0.17 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.3m lost=false
+10:22:07 [LocCtrl] ACTION=GPS_OK mapUpdate spd=31km/h total=634931m moving=true
+10:22:08 [LocCtrl] #78 lat=34.400254 lon=132.431893 raw=27.2km/h filt=30.1 good=27.2(prev=28.5) acc=3m age=26ms brg=210 | dPos=6.8m dSpd=0.35 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.8m lost=false
+10:22:08 [LocCtrl] ACTION=GPS_OK mapUpdate spd=30km/h total=634938m moving=true
+10:22:09 [LocCtrl] #79 lat=34.400203 lon=132.431861 raw=26.1km/h filt=29.5 good=26.1(prev=27.2) acc=3m age=47ms brg=210 | dPos=6.4m dSpd=0.32 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.4m lost=false
+10:22:09 [LocCtrl] ACTION=GPS_OK mapUpdate spd=30km/h total=634945m moving=true
+10:22:10 [LocCtrl] #80 lat=34.400155 lon=132.431828 raw=25.0km/h filt=28.8 good=25.0(prev=26.1) acc=3m age=36ms brg=210 | dPos=6.1m dSpd=0.29 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.1m lost=false
+10:22:10 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=634951m moving=true
+10:22:11 [LocCtrl] #81 lat=34.400109 lon=132.431798 raw=24.2km/h filt=28.1 good=24.2(prev=25.0) acc=3m age=44ms brg=210 | dPos=5.8m dSpd=0.23 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=5.8m lost=false
+10:22:11 [LocCtrl] ACTION=GPS_OK mapUpdate spd=28km/h total=634957m moving=true
+10:22:12 [LocCtrl] #82 lat=34.400062 lon=132.431769 raw=23.7km/h filt=27.5 good=23.7(prev=24.2) acc=3m age=29ms brg=209 | dPos=5.9m dSpd=0.14 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=5.9m lost=false
+10:22:12 [LocCtrl] ACTION=GPS_OK mapUpdate spd=27km/h total=634962m moving=true
+10:22:13 [LocCtrl] #83 lat=34.400015 lon=132.431741 raw=23.4km/h filt=26.9 good=23.4(prev=23.7) acc=3m age=39ms brg=209 | dPos=5.8m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=5.8m lost=false
+10:22:13 [LocCtrl] ACTION=GPS_OK mapUpdate spd=27km/h total=634968m moving=true
+10:22:14 [LocCtrl] #84 lat=34.399963 lon=132.431711 raw=23.7km/h filt=26.4 good=23.7(prev=23.4) acc=3m age=38ms brg=208 | dPos=6.4m dSpd=0.07 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.4m lost=false
+10:22:14 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=634975m moving=true
+10:22:15 [LocCtrl] #85 lat=34.399882 lon=132.431705 raw=24.2km/h filt=26.0 good=24.2(prev=23.7) acc=3m age=38ms brg=205 | dPos=9.0m dSpd=0.15 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=9.0m lost=false
+10:22:15 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=634984m moving=true
+10:22:16 [LocCtrl] #86 lat=34.399818 lon=132.431680 raw=24.7km/h filt=25.8 good=24.7(prev=24.2) acc=3m age=28ms brg=204 | dPos=7.5m dSpd=0.14 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.5m lost=false
+10:22:16 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=634991m moving=true
+10:22:17 [LocCtrl] #87 lat=34.399759 lon=132.431646 raw=25.1km/h filt=25.7 good=25.1(prev=24.7) acc=3m age=38ms brg=204 | dPos=7.2m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.2m lost=false
+10:22:17 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=634998m moving=true
+10:22:18 [LocCtrl] #88 lat=34.399704 lon=132.431611 raw=25.4km/h filt=25.7 good=25.4(prev=25.1) acc=2m age=18ms brg=205 | dPos=6.9m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.9m lost=false
+10:22:18 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635005m moving=true
+10:22:19 [LocCtrl] #89 lat=34.399645 lon=132.431571 raw=25.8km/h filt=25.7 good=25.8(prev=25.4) acc=2m age=24ms brg=206 | dPos=7.5m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.5m lost=false
+10:22:19 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635013m moving=true
+10:22:20 [LocCtrl] #90 lat=34.399590 lon=132.431529 raw=26.0km/h filt=25.8 good=26.0(prev=25.8) acc=2m age=44ms brg=207 | dPos=7.2m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.2m lost=false
+10:22:20 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635020m moving=true
+10:22:21 [LocCtrl] #91 lat=34.399536 lon=132.431484 raw=26.4km/h filt=25.9 good=26.4(prev=26.0) acc=2m age=26ms brg=208 | dPos=7.3m dSpd=0.11 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.3m lost=false
+10:22:21 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635027m moving=true
+10:22:22 [LocCtrl] #92 lat=34.399477 lon=132.431434 raw=27.0km/h filt=26.0 good=27.0(prev=26.4) acc=2m age=28ms brg=210 | dPos=8.0m dSpd=0.15 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.0m lost=false
+10:22:22 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635035m moving=true
+10:22:23 [LocCtrl] #93 lat=34.399413 lon=132.431383 raw=27.8km/h filt=26.3 good=27.8(prev=27.0) acc=2m age=27ms brg=210 | dPos=8.5m dSpd=0.23 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.5m lost=false
+10:22:23 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635044m moving=true
+10:22:24 [LocCtrl] #94 lat=34.399347 lon=132.431334 raw=28.6km/h filt=26.6 good=28.6(prev=27.8) acc=2m age=25ms brg=210 | dPos=8.6m dSpd=0.23 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.6m lost=false
+10:22:24 [LocCtrl] ACTION=GPS_OK mapUpdate spd=27km/h total=635052m moving=true
+10:22:25 [LocCtrl] #95 lat=34.399277 lon=132.431281 raw=29.5km/h filt=27.1 good=29.5(prev=28.6) acc=2m age=42ms brg=210 | dPos=9.1m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=9.1m lost=false
+10:22:25 [LocCtrl] ACTION=GPS_OK mapUpdate spd=27km/h total=635062m moving=true
+10:22:26 [LocCtrl] #96 lat=34.399206 lon=132.431228 raw=30.3km/h filt=27.6 good=30.3(prev=29.5) acc=2m age=61ms brg=210 | dPos=9.3m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.3m lost=false
+10:22:26 [LocCtrl] ACTION=GPS_OK mapUpdate spd=28km/h total=635071m moving=true
+10:22:27 [LocCtrl] #97 lat=34.399136 lon=132.431177 raw=31.0km/h filt=28.1 good=31.0(prev=30.3) acc=2m age=35ms brg=210 | dPos=9.0m dSpd=0.18 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.0m lost=false
+10:22:27 [LocCtrl] ACTION=GPS_OK mapUpdate spd=28km/h total=635080m moving=true
+10:22:28 [LocCtrl] #98 lat=34.399067 lon=132.431126 raw=31.4km/h filt=28.6 good=31.4(prev=31.0) acc=2m age=33ms brg=210 | dPos=9.0m dSpd=0.11 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.0m lost=false
+10:22:28 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635089m moving=true
+10:22:29 [LocCtrl] #99 lat=34.398997 lon=132.431072 raw=31.7km/h filt=29.0 good=31.7(prev=31.4) acc=2m age=29ms brg=210 | dPos=9.2m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.2m lost=false
+10:22:29 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635098m moving=true
+10:22:30 [LocCtrl] #100 lat=34.398931 lon=132.431017 raw=31.4km/h filt=29.4 good=31.4(prev=31.7) acc=2m age=42ms brg=211 | dPos=8.9m dSpd=0.06 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=8.9m lost=false
+10:22:30 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635107m moving=true
+10:22:31 [LocCtrl] #101 lat=34.398869 lon=132.430947 raw=31.2km/h filt=29.7 good=31.2(prev=31.4) acc=2m age=40ms brg=214 | dPos=9.5m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=9.5m lost=false
+10:22:31 [LocCtrl] ACTION=GPS_OK mapUpdate spd=30km/h total=635116m moving=true
+10:22:32 [LocCtrl] #102 lat=34.398821 lon=132.430883 raw=30.3km/h filt=29.8 good=30.3(prev=31.2) acc=2m age=23ms brg=217 | dPos=7.9m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=true drift=7.9m lost=false
+10:22:32 [LocCtrl] ACTION=GPS_OK mapUpdate spd=30km/h total=635124m moving=true
+10:22:33 [LocCtrl] #103 lat=34.398781 lon=132.430822 raw=29.1km/h filt=29.7 good=29.1(prev=30.3) acc=2m age=24ms brg=220 | dPos=7.2m dSpd=0.33 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.2m lost=false
+10:22:33 [LocCtrl] ACTION=GPS_OK mapUpdate spd=30km/h total=635132m moving=true
+10:22:34 [LocCtrl] #104 lat=34.398742 lon=132.430764 raw=28.2km/h filt=29.4 good=28.2(prev=29.1) acc=2m age=38ms brg=222 | dPos=6.9m dSpd=0.26 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.9m lost=false
+10:22:34 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635138m moving=true
+10:22:35 [LocCtrl] #105 lat=34.398703 lon=132.430702 raw=27.8km/h filt=29.2 good=27.8(prev=28.2) acc=2m age=43ms brg=223 | dPos=7.2m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.2m lost=false
+10:22:35 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635146m moving=true
+10:22:36 [LocCtrl] #106 lat=34.398661 lon=132.430638 raw=27.7km/h filt=29.0 good=27.7(prev=27.8) acc=3m age=28ms brg=225 | dPos=7.5m dSpd=0.03 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.5m lost=false
+10:22:36 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635153m moving=true
+10:22:37 [LocCtrl] #107 lat=34.398623 lon=132.430563 raw=28.1km/h filt=28.8 good=28.1(prev=27.7) acc=3m age=31ms brg=228 | dPos=8.1m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.1m lost=false
+10:22:37 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635161m moving=true
+10:22:38 [LocCtrl] #108 lat=34.398587 lon=132.430488 raw=28.1km/h filt=28.7 good=28.1(prev=28.1) acc=3m age=29ms brg=230 | dPos=8.0m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.0m lost=false
+10:22:38 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635169m moving=true
+10:22:39 [LocCtrl] #109 lat=34.398554 lon=132.430420 raw=27.4km/h filt=28.5 good=27.4(prev=28.1) acc=3m age=24ms brg=231 | dPos=7.3m dSpd=0.21 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.3m lost=false
+10:22:39 [LocCtrl] ACTION=GPS_OK mapUpdate spd=29km/h total=635176m moving=true
+10:22:40 [LocCtrl] #110 lat=34.398525 lon=132.430362 raw=25.6km/h filt=28.1 good=25.6(prev=27.4) acc=3m age=28ms brg=232 | dPos=6.2m dSpd=0.49 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=6.2m lost=false
+10:22:40 [LocCtrl] ACTION=GPS_OK mapUpdate spd=28km/h total=635183m moving=true
+10:22:41 [LocCtrl] #111 lat=34.398501 lon=132.430314 raw=22.7km/h filt=27.3 good=22.7(prev=25.6) acc=3m age=89ms brg=233 | dPos=5.1m dSpd=0.80 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=5.1m lost=false
+10:22:41 [LocCtrl] ACTION=GPS_OK mapUpdate spd=27km/h total=635188m moving=true
+10:22:42 [LocCtrl] #112 lat=34.398484 lon=132.430275 raw=19.5km/h filt=26.1 good=19.5(prev=22.7) acc=3m age=31ms brg=234 | dPos=4.1m dSpd=0.90 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=4.1m lost=false
+10:22:42 [LocCtrl] ACTION=GPS_OK mapUpdate spd=26km/h total=635192m moving=true
+10:22:43 [LocCtrl] #113 lat=34.398476 lon=132.430247 raw=15.6km/h filt=24.6 good=15.6(prev=19.5) acc=3m age=38ms brg=235 | dPos=2.7m dSpd=1.09 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=2.7m lost=false
+10:22:43 [LocCtrl] ACTION=GPS_OK mapUpdate spd=25km/h total=635192m moving=true
+10:22:44 [LocCtrl] #114 lat=34.398470 lon=132.430223 raw=12.6km/h filt=22.8 good=12.6(prev=15.6) acc=3m age=39ms brg=236 | dPos=2.3m dSpd=0.84 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=2.3m lost=false
+10:22:44 [LocCtrl] ACTION=GPS_OK mapUpdate spd=23km/h total=635192m moving=true
+10:22:45 [LocCtrl] #115 lat=34.398462 lon=132.430202 raw=11.0km/h filt=21.0 good=11.0(prev=12.6) acc=3m age=40ms brg=234 | dPos=2.1m dSpd=0.45 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=2.1m lost=false
+10:22:45 [LocCtrl] ACTION=GPS_OK mapUpdate spd=21km/h total=635192m moving=true
+10:22:46 [LocCtrl] #116 lat=34.398451 lon=132.430182 raw=10.0km/h filt=19.3 good=10.0(prev=11.0) acc=3m age=25ms brg=232 | dPos=2.2m dSpd=0.27 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.2m lost=false
+10:22:46 [LocCtrl] ACTION=GPS_OK mapUpdate spd=19km/h total=635192m moving=true
+10:22:47 [LocCtrl] #117 lat=34.398441 lon=132.430161 raw=9.4km/h filt=17.8 good=9.4(prev=10.0) acc=3m age=23ms brg=231 | dPos=2.2m dSpd=0.18 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.2m lost=false
+10:22:47 [LocCtrl] ACTION=GPS_OK mapUpdate spd=18km/h total=635192m moving=true
+10:22:48 [LocCtrl] #118 lat=34.398432 lon=132.430142 raw=8.7km/h filt=16.5 good=8.7(prev=9.4) acc=3m age=28ms brg=231 | dPos=2.0m dSpd=0.18 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:22:48 [LocCtrl] ACTION=GPS_OK mapUpdate spd=16km/h total=635192m moving=true
+10:22:49 [LocCtrl] #119 lat=34.398427 lon=132.430122 raw=8.0km/h filt=15.2 good=8.0(prev=8.7) acc=3m age=44ms brg=236 | dPos=2.0m dSpd=0.19 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:22:49 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=635192m moving=true
+10:22:50 [LocCtrl] #120 lat=34.398427 lon=132.430101 raw=7.1km/h filt=14.0 good=7.1(prev=8.0) acc=3m age=40ms brg=246 | dPos=2.0m dSpd=0.25 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:22:50 [LocCtrl] ACTION=GPS_OK mapUpdate spd=14km/h total=635192m moving=true
+10:22:51 [LocCtrl] #121 lat=34.398437 lon=132.430073 raw=7.2km/h filt=13.0 good=7.2(prev=7.1) acc=3m age=38ms brg=256 | dPos=2.8m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.8m lost=false
+10:22:51 [LocCtrl] ACTION=GPS_OK mapUpdate spd=13km/h total=635192m moving=true
+10:22:52 [LocCtrl] #122 lat=34.398443 lon=132.430044 raw=7.6km/h filt=12.2 good=7.6(prev=7.2) acc=3m age=33ms brg=264 | dPos=2.7m dSpd=0.12 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.7m lost=false
+10:22:52 [LocCtrl] ACTION=GPS_OK mapUpdate spd=12km/h total=635192m moving=true
+10:22:53 [LocCtrl] #123 lat=34.398453 lon=132.430017 raw=7.7km/h filt=11.5 good=7.7(prev=7.6) acc=3m age=35ms brg=273 | dPos=2.8m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.8m lost=false
+10:22:53 [LocCtrl] ACTION=GPS_OK mapUpdate spd=11km/h total=635192m moving=true
+10:22:54 [LocCtrl] #124 lat=34.398463 lon=132.429994 raw=7.5km/h filt=10.9 good=7.5(prev=7.7) acc=3m age=36ms brg=283 | dPos=2.4m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.4m lost=false
+10:22:54 [LocCtrl] ACTION=GPS_OK mapUpdate spd=11km/h total=635192m moving=true
+10:22:55 [LocCtrl] #125 lat=34.398473 lon=132.429978 raw=6.7km/h filt=10.3 good=6.7(prev=7.5) acc=3m age=58ms brg=293 | dPos=1.8m dSpd=0.21 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.8m lost=false
+10:22:55 [LocCtrl] ACTION=GPS_OK mapUpdate spd=10km/h total=635192m moving=true
+10:22:56 [LocCtrl] #126 lat=34.398489 lon=132.429968 raw=6.2km/h filt=9.6 good=6.2(prev=6.7) acc=3m age=36ms brg=297 | dPos=2.0m dSpd=0.14 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:22:56 [LocCtrl] ACTION=GPS_OK mapUpdate spd=10km/h total=635192m moving=true
+10:22:57 [LocCtrl] #127 lat=34.398498 lon=132.429950 raw=6.5km/h filt=9.2 good=6.5(prev=6.2) acc=3m age=25ms brg=295 | dPos=1.9m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.9m lost=false
+10:22:57 [LocCtrl] ACTION=GPS_OK mapUpdate spd=9km/h total=635192m moving=true
+10:22:58 [LocCtrl] #128 lat=34.398505 lon=132.429931 raw=6.7km/h filt=8.8 good=6.7(prev=6.5) acc=3m age=35ms brg=295 | dPos=2.0m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:22:58 [LocCtrl] ACTION=GPS_OK mapUpdate spd=9km/h total=635192m moving=true
+10:22:59 [LocCtrl] #129 lat=34.398513 lon=132.429912 raw=6.5km/h filt=8.5 good=6.5(prev=6.7) acc=3m age=23ms brg=296 | dPos=1.9m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.9m lost=false
+10:22:59 [LocCtrl] ACTION=GPS_OK mapUpdate spd=8km/h total=635192m moving=true
+10:23:00 [LocCtrl] #130 lat=34.398519 lon=132.429901 raw=3.2km/h filt=7.7 good=0.0(prev=6.5) acc=3m age=26ms brg=284 | dPos=1.2m dSpd=0.92 posCh=false spdCh=true stale=0ms frozen=false fast=false drift=1.2m lost=false
+10:23:00 [LocCtrl] ACTION=GPS_OK mapUpdate spd=8km/h total=635192m moving=true
+10:23:01 [LocCtrl] #131 lat=34.398524 lon=132.429896 raw=1.7km/h filt=6.8 good=0.0(prev=0.0) acc=3m age=25ms brg=279 | dPos=0.7m dSpd=0.41 posCh=false spdCh=true stale=0ms frozen=false fast=false drift=0.7m lost=false
+10:23:01 [LocCtrl] ACTION=GPS_OK mapUpdate spd=7km/h total=635192m moving=true
+10:23:02 [LocCtrl] #132 lat=34.398527 lon=132.429893 raw=0.9km/h filt=5.9 good=0.0(prev=0.0) acc=3m age=55ms brg=276 | dPos=0.5m dSpd=0.21 posCh=false spdCh=false stale=1030ms frozen=false fast=false drift=0.5m lost=false
+10:23:02 [LocCtrl] ACTION=GPS_OK mapUpdate spd=6km/h total=635192m moving=true
+10:23:03 [LocCtrl] #133 lat=34.398528 lon=132.429893 raw=0.5km/h filt=5.1 good=0.0(prev=0.0) acc=3m age=27ms brg=274 | dPos=0.6m dSpd=0.33 posCh=false spdCh=false stale=1998ms frozen=false fast=false drift=0.6m lost=false
+10:23:03 [LocCtrl] ACTION=GPS_OK mapUpdate spd=5km/h total=635192m moving=true
+10:23:04 [LocCtrl] #134 lat=34.398528 lon=132.429893 raw=0.3km/h filt=4.4 good=0.0(prev=0.0) acc=3m age=26ms brg=296 | dPos=0.6m dSpd=0.39 posCh=false spdCh=false stale=2998ms frozen=false fast=false drift=0.6m lost=false
+10:23:04 [LocCtrl] ACTION=GPS_OK mapUpdate spd=4km/h total=635192m moving=true
+10:23:05 [LocCtrl] #135 lat=34.398528 lon=132.429893 raw=0.1km/h filt=3.7 good=0.0(prev=0.0) acc=3m age=30ms brg=296 | dPos=0.6m dSpd=0.43 posCh=false spdCh=true stale=0ms frozen=false fast=false drift=0.6m lost=false
+10:23:05 [LocCtrl] ACTION=GPS_OK mapUpdate spd=4km/h total=635192m moving=true
+10:23:06 [LocCtrl] #136 lat=34.398539 lon=132.429868 raw=0.2km/h filt=3.2 good=0.0(prev=0.0) acc=3m age=30ms brg=296 | dPos=2.6m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.6m lost=false
+10:23:06 [LocCtrl] ACTION=GPS_OK mapUpdate spd=3km/h total=635192m moving=true
+10:23:07 [LocCtrl] #137 lat=34.398546 lon=132.429854 raw=0.2km/h filt=2.7 good=0.0(prev=0.0) acc=3m age=29ms brg=296 | dPos=1.5m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.5m lost=false
+10:23:07 [LocCtrl] ACTION=GPS_OK mapUpdate spd=3km/h total=635192m moving=true
+10:23:08 [LocCtrl] #138 lat=34.398556 lon=132.429835 raw=0.2km/h filt=2.4 good=0.0(prev=0.0) acc=3m age=34ms brg=296 | dPos=2.0m dSpd=0.00 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:23:08 [LocCtrl] ACTION=GPS_OK mapUpdate spd=2km/h total=635192m moving=true
+10:23:09 [LocCtrl] #139 lat=34.398569 lon=132.429813 raw=0.2km/h filt=2.0 good=0.0(prev=0.0) acc=3m age=31ms brg=296 | dPos=2.5m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.5m lost=false
+10:23:09 [LocCtrl] ACTION=GPS_OK mapUpdate spd=2km/h total=635192m moving=true
+10:23:10 [LocCtrl] #140 lat=34.398574 lon=132.429789 raw=0.3km/h filt=1.8 good=0.0(prev=0.0) acc=3m age=253ms brg=296 | dPos=2.3m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.3m lost=false
+10:23:10 [LocCtrl] ACTION=GPS_OK mapUpdate spd=2km/h total=635192m moving=true
+10:23:11 [LocCtrl] #141 lat=34.398583 lon=132.429771 raw=0.2km/h filt=1.5 good=0.0(prev=0.0) acc=3m age=37ms brg=296 | dPos=1.9m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.9m lost=false
+10:23:11 [LocCtrl] ACTION=GPS_OK mapUpdate spd=2km/h total=635192m moving=true
+10:23:12 [LocCtrl] #142 lat=34.398588 lon=132.429752 raw=0.2km/h filt=1.4 good=0.0(prev=0.0) acc=3m age=21ms brg=296 | dPos=1.9m dSpd=0.00 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.9m lost=false
+10:23:12 [LocCtrl] ACTION=GPS_OK mapUpdate spd=1km/h total=635192m moving=true
+10:23:13 [LocCtrl] #143 lat=34.398576 lon=132.429720 raw=0.3km/h filt=1.2 good=0.0(prev=0.0) acc=3m age=27ms brg=296 | dPos=3.2m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=3.2m lost=false
+10:23:13 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=635192m moving=true
+10:23:14 [LocCtrl] #144 lat=34.398554 lon=132.429676 raw=3.5km/h filt=1.5 good=0.0(prev=0.0) acc=3m age=22ms brg=255 | dPos=4.8m dSpd=0.88 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=4.8m lost=false
+10:23:14 [LocCtrl] ACTION=GPS_OK mapUpdate spd=2km/h total=635192m moving=true
+10:23:15 [LocCtrl] #145 lat=34.398530 lon=132.429630 raw=6.4km/h filt=2.3 good=6.4(prev=0.0) acc=3m age=25ms brg=249 | dPos=5.0m dSpd=0.80 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=5.0m lost=false
+10:23:15 [LocCtrl] ACTION=GPS_OK mapUpdate spd=2km/h total=635192m moving=true
+10:23:16 [LocCtrl] #146 lat=34.398493 lon=132.429571 raw=9.4km/h filt=3.3 good=9.4(prev=6.4) acc=3m age=24ms brg=244 | dPos=6.8m dSpd=0.85 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=6.8m lost=false
+10:23:16 [LocCtrl] ACTION=GPS_OK mapUpdate spd=3km/h total=635192m moving=true
+10:23:17 [LocCtrl] #147 lat=34.398444 lon=132.429502 raw=12.7km/h filt=4.7 good=12.7(prev=9.4) acc=3m age=26ms brg=241 | dPos=8.3m dSpd=0.90 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=8.3m lost=false
+10:23:17 [LocCtrl] ACTION=GPS_OK mapUpdate spd=5km/h total=635192m moving=true
+10:23:18 [LocCtrl] #148 lat=34.398395 lon=132.429431 raw=15.6km/h filt=6.4 good=15.6(prev=12.7) acc=3m age=28ms brg=238 | dPos=8.6m dSpd=0.80 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=8.6m lost=false
+10:23:18 [LocCtrl] ACTION=GPS_OK mapUpdate spd=6km/h total=635192m moving=true
+10:23:19 [LocCtrl] #149 lat=34.398348 lon=132.429366 raw=17.8km/h filt=8.1 good=17.8(prev=15.6) acc=3m age=29ms brg=235 | dPos=7.9m dSpd=0.61 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=7.9m lost=false
+10:23:19 [LocCtrl] ACTION=GPS_OK mapUpdate spd=8km/h total=635192m moving=true
+10:23:20 [LocCtrl] #150 lat=34.398303 lon=132.429307 raw=19.4km/h filt=9.8 good=19.4(prev=17.8) acc=3m age=25ms brg=232 | dPos=7.4m dSpd=0.45 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=7.4m lost=false
+10:23:20 [LocCtrl] ACTION=GPS_OK mapUpdate spd=10km/h total=635192m moving=true
+10:23:21 [LocCtrl] #151 lat=34.398258 lon=132.429250 raw=20.5km/h filt=11.4 good=20.5(prev=19.4) acc=3m age=55ms brg=230 | dPos=7.2m dSpd=0.32 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.2m lost=false
+10:23:21 [LocCtrl] ACTION=GPS_OK mapUpdate spd=11km/h total=635199m moving=true
+10:23:22 [LocCtrl] #152 lat=34.398211 lon=132.429194 raw=21.4km/h filt=12.9 good=21.4(prev=20.5) acc=3m age=31ms brg=229 | dPos=7.3m dSpd=0.25 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.3m lost=false
+10:23:22 [LocCtrl] ACTION=GPS_OK mapUpdate spd=13km/h total=635206m moving=true
+10:23:23 [LocCtrl] #153 lat=34.398174 lon=132.429146 raw=21.7km/h filt=14.2 good=21.7(prev=21.4) acc=3m age=58ms brg=228 | dPos=6.1m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.1m lost=false
+10:23:23 [LocCtrl] ACTION=GPS_OK mapUpdate spd=14km/h total=635212m moving=true
+10:23:24 [LocCtrl] #154 lat=34.398133 lon=132.429106 raw=21.8km/h filt=15.4 good=21.8(prev=21.7) acc=3m age=34ms brg=226 | dPos=5.9m dSpd=0.02 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=5.9m lost=false
+10:23:24 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=635218m moving=true
+10:23:25 [LocCtrl] #155 lat=34.398090 lon=132.429068 raw=21.9km/h filt=16.3 good=21.9(prev=21.8) acc=3m age=27ms brg=224 | dPos=5.9m dSpd=0.03 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=5.9m lost=false
+10:23:25 [LocCtrl] ACTION=GPS_OK mapUpdate spd=16km/h total=635224m moving=true
+10:23:26 [LocCtrl] #156 lat=34.398045 lon=132.429028 raw=22.2km/h filt=17.2 good=22.2(prev=21.9) acc=3m age=31ms brg=222 | dPos=6.2m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=6.2m lost=false
+10:23:26 [LocCtrl] ACTION=GPS_OK mapUpdate spd=17km/h total=635230m moving=true
+10:23:27 [LocCtrl] #157 lat=34.398010 lon=132.428957 raw=22.9km/h filt=18.1 good=22.9(prev=22.2) acc=3m age=20ms brg=224 | dPos=7.6m dSpd=0.20 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=7.6m lost=false
+10:23:27 [LocCtrl] ACTION=GPS_OK mapUpdate spd=18km/h total=635238m moving=true
+10:23:28 [LocCtrl] #158 lat=34.397987 lon=132.428867 raw=23.7km/h filt=18.9 good=23.7(prev=22.9) acc=3m age=46ms brg=227 | dPos=8.6m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.6m lost=false
+10:23:28 [LocCtrl] ACTION=GPS_OK mapUpdate spd=19km/h total=635247m moving=true
+10:23:29 [LocCtrl] #159 lat=34.397942 lon=132.428795 raw=24.6km/h filt=19.8 good=24.6(prev=23.7) acc=3m age=34ms brg=228 | dPos=8.3m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.3m lost=false
+10:23:29 [LocCtrl] ACTION=GPS_OK mapUpdate spd=20km/h total=635255m moving=true
+10:23:30 [LocCtrl] #160 lat=34.397890 lon=132.428725 raw=25.5km/h filt=20.6 good=25.5(prev=24.6) acc=3m age=29ms brg=228 | dPos=8.6m dSpd=0.24 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.6m lost=false
+10:23:30 [LocCtrl] ACTION=GPS_OK mapUpdate spd=21km/h total=635263m moving=true
+10:23:31 [LocCtrl] #161 lat=34.397837 lon=132.428659 raw=26.2km/h filt=21.5 good=26.2(prev=25.5) acc=3m age=27ms brg=227 | dPos=8.4m dSpd=0.20 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.4m lost=false
+10:23:31 [LocCtrl] ACTION=GPS_OK mapUpdate spd=21km/h total=635272m moving=true
+10:23:32 [LocCtrl] #162 lat=34.397779 lon=132.428594 raw=26.9km/h filt=22.3 good=26.9(prev=26.2) acc=3m age=22ms brg=227 | dPos=8.8m dSpd=0.21 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.8m lost=false
+10:23:32 [LocCtrl] ACTION=GPS_OK mapUpdate spd=22km/h total=635281m moving=true
+10:23:33 [LocCtrl] #163 lat=34.397720 lon=132.428529 raw=27.5km/h filt=23.1 good=27.5(prev=26.9) acc=3m age=28ms brg=226 | dPos=8.9m dSpd=0.16 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=8.9m lost=false
+10:23:33 [LocCtrl] ACTION=GPS_OK mapUpdate spd=23km/h total=635290m moving=true
+10:23:34 [LocCtrl] #164 lat=34.397648 lon=132.428472 raw=27.7km/h filt=23.8 good=27.7(prev=27.5) acc=3m age=27ms brg=224 | dPos=9.5m dSpd=0.05 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=9.5m lost=false
+10:23:34 [LocCtrl] ACTION=GPS_OK mapUpdate spd=24km/h total=635299m moving=true
+10:23:35 [LocCtrl] #165 lat=34.397596 lon=132.428422 raw=25.9km/h filt=24.1 good=25.9(prev=27.7) acc=3m age=49ms brg=224 | dPos=7.5m dSpd=0.51 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=7.5m lost=false
+10:23:35 [LocCtrl] ACTION=GPS_OK mapUpdate spd=24km/h total=635306m moving=true
+10:23:36 [LocCtrl] #166 lat=34.397553 lon=132.428383 raw=22.1km/h filt=23.8 good=22.1(prev=25.9) acc=3m age=42ms brg=223 | dPos=6.0m dSpd=1.06 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=6.0m lost=false
+10:23:36 [LocCtrl] ACTION=GPS_OK mapUpdate spd=24km/h total=635312m moving=true
+10:23:37 [LocCtrl] #167 lat=34.397524 lon=132.428355 raw=17.3km/h filt=22.8 good=17.3(prev=22.1) acc=3m age=45ms brg=222 | dPos=4.1m dSpd=1.32 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=4.1m lost=false
+10:23:37 [LocCtrl] ACTION=GPS_OK mapUpdate spd=23km/h total=635317m moving=true
+10:23:38 [LocCtrl] #168 lat=34.397508 lon=132.428335 raw=12.5km/h filt=21.3 good=12.5(prev=17.3) acc=3m age=34ms brg=222 | dPos=2.6m dSpd=1.34 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=2.6m lost=false
+10:23:38 [LocCtrl] ACTION=GPS_OK mapUpdate spd=21km/h total=635317m moving=true
+10:23:39 [LocCtrl] #169 lat=34.397495 lon=132.428321 raw=9.4km/h filt=19.5 good=9.4(prev=12.5) acc=3m age=36ms brg=219 | dPos=2.0m dSpd=0.87 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=2.0m lost=false
+10:23:39 [LocCtrl] ACTION=GPS_OK mapUpdate spd=19km/h total=635317m moving=true
+10:23:40 [LocCtrl] #170 lat=34.397479 lon=132.428308 raw=8.6km/h filt=17.9 good=8.6(prev=9.4) acc=3m age=37ms brg=218 | dPos=2.1m dSpd=0.22 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.1m lost=false
+10:23:40 [LocCtrl] ACTION=GPS_OK mapUpdate spd=18km/h total=635317m moving=true
+10:23:41 [LocCtrl] #171 lat=34.397460 lon=132.428293 raw=9.1km/h filt=16.6 good=9.1(prev=8.6) acc=3m age=42ms brg=216 | dPos=2.5m dSpd=0.14 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.5m lost=false
+10:23:41 [LocCtrl] ACTION=GPS_OK mapUpdate spd=17km/h total=635317m moving=true
+10:23:42 [LocCtrl] #172 lat=34.397434 lon=132.428274 raw=10.5km/h filt=15.6 good=10.5(prev=9.1) acc=3m age=43ms brg=213 | dPos=3.4m dSpd=0.39 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=3.4m lost=false
+10:23:42 [LocCtrl] ACTION=GPS_OK mapUpdate spd=16km/h total=635320m moving=true
+10:23:43 [LocCtrl] #173 lat=34.397400 lon=132.428255 raw=11.9km/h filt=15.1 good=11.9(prev=10.5) acc=3m age=53ms brg=210 | dPos=4.1m dSpd=0.38 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=4.1m lost=false
+10:23:43 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=635324m moving=true
+10:23:44 [LocCtrl] #174 lat=34.397365 lon=132.428233 raw=13.1km/h filt=14.8 good=13.1(prev=11.9) acc=3m age=44ms brg=210 | dPos=4.5m dSpd=0.33 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=4.5m lost=false
+10:23:44 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=635329m moving=true
+10:23:45 [LocCtrl] #175 lat=34.397319 lon=132.428215 raw=14.4km/h filt=14.7 good=14.4(prev=13.1) acc=3m age=22ms brg=211 | dPos=5.3m dSpd=0.38 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=5.3m lost=false
+10:23:45 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=635334m moving=true
+10:23:46 [LocCtrl] #176 lat=34.397276 lon=132.428181 raw=16.0km/h filt=14.9 good=16.0(prev=14.4) acc=3m age=36ms brg=212 | dPos=5.7m dSpd=0.45 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=5.7m lost=false
+10:23:46 [LocCtrl] ACTION=GPS_OK mapUpdate spd=15km/h total=635340m moving=true
+10:23:47 [Weather] Lấy dữ liệu thời tiết tọa độ: 34.397552490234375,132.42837524414062
