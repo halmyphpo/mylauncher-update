@@ -1,0 +1,16 @@
+16:45:03 [LogHelper] Upload all log and delete
+16:45:11 [LocCtrl] START location + watchdog
+16:45:15 [LocCtrl] WATCHDOG silent=3105ms speed=0km/h — skip (not fast enough)
+16:45:16 [LocCtrl] WATCHDOG silent=4129ms speed=0km/h — skip (not fast enough)
+16:45:17 [LocCtrl] WATCHDOG silent=5145ms speed=0km/h — skip (not fast enough)
+16:45:18 [LocCtrl] WATCHDOG silent=6164ms speed=0km/h — skip (not fast enough)
+16:45:19 [LocCtrl] WATCHDOG silent=7178ms speed=0km/h — skip (not fast enough)
+16:45:20 [LocCtrl] WATCHDOG silent=8195ms speed=0km/h — skip (not fast enough)
+18:23:18 [LocCtrl] WATCHDOG silent=5886937ms speed=0km/h — skip (not fast enough)
+18:23:19 [LocCtrl] WATCHDOG silent=5887957ms speed=0km/h — skip (not fast enough)
+18:23:20 [LocCtrl] WATCHDOG silent=5888993ms speed=0km/h — skip (not fast enough)
+18:23:21 [LocCtrl] WATCHDOG silent=5890011ms speed=0km/h — skip (not fast enough)
+18:23:22 [LocCtrl] WATCHDOG silent=5891038ms speed=0km/h — skip (not fast enough)
+18:23:24 [LocCtrl] WATCHDOG silent=5892060ms speed=0km/h — skip (not fast enough)
+18:23:25 [LocCtrl] WATCHDOG silent=5893498ms speed=0km/h — skip (not fast enough)
+18:23:25 [Weather] Lấy dữ liệu thời tiết tọa độ: 34.41059112548828,132.4405975341797
