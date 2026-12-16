@@ -1,0 +1,29 @@
+17:01:16 [LogHelper] Upload all log and delete
+17:01:23 [LocCtrl] START location + watchdog
+17:01:26 [LocCtrl] WATCHDOG silent=3025ms speed=0km/h — skip (not fast enough)
+17:01:27 [LocCtrl] WATCHDOG silent=4029ms speed=0km/h — skip (not fast enough)
+17:01:28 [LocCtrl] WATCHDOG silent=5533ms speed=0km/h — skip (not fast enough)
+17:01:29 [LocCtrl] WATCHDOG silent=6537ms speed=0km/h — skip (not fast enough)
+17:01:30 [LocCtrl] WATCHDOG silent=7543ms speed=0km/h — skip (not fast enough)
+17:01:31 [LocCtrl] WATCHDOG silent=8547ms speed=0km/h — skip (not fast enough)
+17:01:32 [LocCtrl] WATCHDOG silent=9551ms speed=0km/h — skip (not fast enough)
+17:01:33 [LocCtrl] WATCHDOG silent=10555ms speed=0km/h — skip (not fast enough)
+17:01:34 [LocCtrl] WATCHDOG silent=11559ms speed=0km/h — skip (not fast enough)
+17:01:35 [LocCtrl] WATCHDOG silent=12563ms speed=0km/h — skip (not fast enough)
+17:01:36 [LocCtrl] WATCHDOG silent=13566ms speed=0km/h — skip (not fast enough)
+17:01:37 [LocCtrl] WATCHDOG silent=14569ms speed=0km/h — skip (not fast enough)
+17:01:38 [LocCtrl] WATCHDOG silent=15577ms speed=0km/h — skip (not fast enough)
+17:01:39 [LocCtrl] WATCHDOG silent=16582ms speed=0km/h — skip (not fast enough)
+17:01:40 [LocCtrl] WATCHDOG silent=17586ms speed=0km/h — skip (not fast enough)
+17:01:41 [LocCtrl] WATCHDOG silent=18609ms speed=0km/h — skip (not fast enough)
+17:01:42 [LocCtrl] WATCHDOG silent=19614ms speed=0km/h — skip (not fast enough)
+17:01:43 [LocCtrl] WATCHDOG silent=20619ms speed=0km/h — skip (not fast enough)
+17:01:44 [LocCtrl] WATCHDOG silent=21624ms speed=0km/h — skip (not fast enough)
+17:01:45 [LocCtrl] WATCHDOG silent=22628ms speed=0km/h — skip (not fast enough)
+17:01:46 [LocCtrl] WATCHDOG silent=23632ms speed=0km/h — skip (not fast enough)
+17:01:47 [LocCtrl] WATCHDOG silent=24637ms speed=0km/h — skip (not fast enough)
+17:01:48 [LocCtrl] WATCHDOG silent=25641ms speed=0km/h — skip (not fast enough)
+17:01:49 [LocCtrl] WATCHDOG silent=26646ms speed=0km/h — skip (not fast enough)
+17:01:50 [LocCtrl] #1 lat=34.410617 lon=132.440220 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=20m age=3532ms brg=218 | dPos=-1.0m dSpd=-1.00 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=0.0m lost=false
+17:01:50 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=746908m moving=true
+17:01:51 [Weather] Lấy dữ liệu thời tiết tọa độ: 34.41061782836914,132.44021606445312
