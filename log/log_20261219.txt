@@ -1,0 +1,2 @@
+06:33:39 [LogHelper] Upload all log and delete
+08:28:35 [Weather] Lấy dữ liệu thời tiết tọa độ: 34.410579681396484,132.4408416748047
