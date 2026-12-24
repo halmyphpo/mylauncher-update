@@ -1,0 +1,250 @@
+17:37:16 [LogHelper] Upload all log and delete
+17:37:22 [LocCtrl] START location + watchdog
+17:37:26 [LocCtrl] WATCHDOG silent=3071ms speed=0km/h — skip (not fast enough)
+17:37:27 [LocCtrl] WATCHDOG silent=4108ms speed=0km/h — skip (not fast enough)
+17:37:28 [LocCtrl] WATCHDOG silent=5116ms speed=0km/h — skip (not fast enough)
+17:37:29 [LocCtrl] WATCHDOG silent=6171ms speed=0km/h — skip (not fast enough)
+17:37:30 [LocCtrl] WATCHDOG silent=7176ms speed=0km/h — skip (not fast enough)
+17:37:31 [LocCtrl] WATCHDOG silent=8207ms speed=0km/h — skip (not fast enough)
+17:37:32 [LocCtrl] WATCHDOG silent=9214ms speed=0km/h — skip (not fast enough)
+17:37:33 [LocCtrl] WATCHDOG silent=10302ms speed=0km/h — skip (not fast enough)
+17:37:34 [LocCtrl] WATCHDOG silent=11349ms speed=0km/h — skip (not fast enough)
+17:37:35 [LocCtrl] WATCHDOG silent=12413ms speed=0km/h — skip (not fast enough)
+17:37:36 [LocCtrl] WATCHDOG silent=13416ms speed=0km/h — skip (not fast enough)
+17:37:37 [LocCtrl] WATCHDOG silent=14421ms speed=0km/h — skip (not fast enough)
+17:37:38 [LocCtrl] WATCHDOG silent=15469ms speed=0km/h — skip (not fast enough)
+17:37:39 [LocCtrl] WATCHDOG silent=16473ms speed=0km/h — skip (not fast enough)
+17:37:40 [LocCtrl] WATCHDOG silent=17476ms speed=0km/h — skip (not fast enough)
+17:37:41 [LocCtrl] WATCHDOG silent=18502ms speed=0km/h — skip (not fast enough)
+17:37:42 [LocCtrl] WATCHDOG silent=19516ms speed=0km/h — skip (not fast enough)
+17:37:43 [LocCtrl] WATCHDOG silent=20536ms speed=0km/h — skip (not fast enough)
+17:37:44 [LocCtrl] WATCHDOG silent=21613ms speed=0km/h — skip (not fast enough)
+17:37:45 [LocCtrl] WATCHDOG silent=22628ms speed=0km/h — skip (not fast enough)
+17:37:46 [LocCtrl] WATCHDOG silent=23645ms speed=0km/h — skip (not fast enough)
+17:37:47 [LocCtrl] WATCHDOG silent=24648ms speed=0km/h — skip (not fast enough)
+17:37:48 [LocCtrl] WATCHDOG silent=25662ms speed=0km/h — skip (not fast enough)
+17:37:49 [LocCtrl] WATCHDOG silent=26666ms speed=0km/h — skip (not fast enough)
+17:37:50 [LocCtrl] WATCHDOG silent=27671ms speed=0km/h — skip (not fast enough)
+17:37:51 [LocCtrl] WATCHDOG silent=28679ms speed=0km/h — skip (not fast enough)
+17:37:52 [LocCtrl] WATCHDOG silent=29929ms speed=0km/h — skip (not fast enough)
+17:37:53 [LocCtrl] WATCHDOG silent=30933ms speed=0km/h — skip (not fast enough)
+17:37:54 [LocCtrl] WATCHDOG silent=31942ms speed=0km/h — skip (not fast enough)
+17:37:55 [LocCtrl] WATCHDOG silent=32969ms speed=0km/h — skip (not fast enough)
+17:37:56 [LocCtrl] WATCHDOG silent=34012ms speed=0km/h — skip (not fast enough)
+17:37:57 [LocCtrl] WATCHDOG silent=35033ms speed=0km/h — skip (not fast enough)
+17:37:58 [LocCtrl] WATCHDOG silent=36047ms speed=0km/h — skip (not fast enough)
+17:38:00 [LocCtrl] WATCHDOG silent=37327ms speed=0km/h — skip (not fast enough)
+17:38:01 [LocCtrl] WATCHDOG silent=38516ms speed=0km/h — skip (not fast enough)
+17:38:02 [LocCtrl] WATCHDOG silent=39528ms speed=0km/h — skip (not fast enough)
+17:38:03 [LocCtrl] WATCHDOG silent=40532ms speed=0km/h — skip (not fast enough)
+17:38:04 [LocCtrl] WATCHDOG silent=41536ms speed=0km/h — skip (not fast enough)
+17:38:07 [LocCtrl] WATCHDOG silent=44791ms speed=0km/h — skip (not fast enough)
+17:38:08 [LocCtrl] WATCHDOG silent=45796ms speed=0km/h — skip (not fast enough)
+17:38:09 [LocCtrl] WATCHDOG silent=46799ms speed=0km/h — skip (not fast enough)
+17:38:10 [LocCtrl] WATCHDOG silent=47802ms speed=0km/h — skip (not fast enough)
+17:38:11 [LocCtrl] WATCHDOG silent=48806ms speed=0km/h — skip (not fast enough)
+17:38:12 [LocCtrl] WATCHDOG silent=49812ms speed=0km/h — skip (not fast enough)
+17:38:13 [LocCtrl] WATCHDOG silent=50816ms speed=0km/h — skip (not fast enough)
+17:38:14 [LocCtrl] WATCHDOG silent=51821ms speed=0km/h — skip (not fast enough)
+17:38:15 [LocCtrl] WATCHDOG silent=52823ms speed=0km/h — skip (not fast enough)
+17:38:16 [LocCtrl] WATCHDOG silent=53828ms speed=0km/h — skip (not fast enough)
+17:38:17 [LocCtrl] WATCHDOG silent=54834ms speed=0km/h — skip (not fast enough)
+17:38:32 [LocCtrl] WATCHDOG silent=69994ms speed=0km/h — skip (not fast enough)
+17:38:33 [LocCtrl] WATCHDOG silent=71064ms speed=0km/h — skip (not fast enough)
+17:38:34 [LocCtrl] WATCHDOG silent=72068ms speed=0km/h — skip (not fast enough)
+17:38:36 [LocCtrl] WATCHDOG silent=73072ms speed=0km/h — skip (not fast enough)
+17:38:37 [LocCtrl] WATCHDOG silent=74077ms speed=0km/h — skip (not fast enough)
+17:38:38 [LocCtrl] WATCHDOG silent=75080ms speed=0km/h — skip (not fast enough)
+17:38:39 [LocCtrl] WATCHDOG silent=76085ms speed=0km/h — skip (not fast enough)
+17:38:40 [LocCtrl] WATCHDOG silent=77089ms speed=0km/h — skip (not fast enough)
+17:38:41 [LocCtrl] WATCHDOG silent=78093ms speed=0km/h — skip (not fast enough)
+17:38:42 [LocCtrl] WATCHDOG silent=79097ms speed=0km/h — skip (not fast enough)
+17:38:43 [LocCtrl] WATCHDOG silent=80101ms speed=0km/h — skip (not fast enough)
+17:39:08 [LocCtrl] WATCHDOG silent=105125ms speed=0km/h — skip (not fast enough)
+17:39:09 [LocCtrl] WATCHDOG silent=106151ms speed=0km/h — skip (not fast enough)
+17:39:10 [LocCtrl] WATCHDOG silent=107154ms speed=0km/h — skip (not fast enough)
+17:39:11 [LocCtrl] WATCHDOG silent=108157ms speed=0km/h — skip (not fast enough)
+17:39:12 [LocCtrl] WATCHDOG silent=109161ms speed=0km/h — skip (not fast enough)
+17:39:13 [LocCtrl] WATCHDOG silent=110164ms speed=0km/h — skip (not fast enough)
+17:39:14 [LocCtrl] WATCHDOG silent=111168ms speed=0km/h — skip (not fast enough)
+17:39:15 [LocCtrl] WATCHDOG silent=112171ms speed=0km/h — skip (not fast enough)
+17:39:16 [LocCtrl] WATCHDOG silent=113175ms speed=0km/h — skip (not fast enough)
+17:39:17 [LocCtrl] WATCHDOG silent=114178ms speed=0km/h — skip (not fast enough)
+17:39:18 [LocCtrl] WATCHDOG silent=115188ms speed=0km/h — skip (not fast enough)
+17:39:19 [LocCtrl] WATCHDOG silent=116453ms speed=0km/h — skip (not fast enough)
+17:39:20 [LocCtrl] WATCHDOG silent=117457ms speed=0km/h — skip (not fast enough)
+17:39:21 [LocCtrl] WATCHDOG silent=118510ms speed=0km/h — skip (not fast enough)
+17:39:22 [LocCtrl] WATCHDOG silent=119514ms speed=0km/h — skip (not fast enough)
+17:39:23 [LocCtrl] WATCHDOG silent=120519ms speed=0km/h — skip (not fast enough)
+17:39:24 [LocCtrl] WATCHDOG silent=121523ms speed=0km/h — skip (not fast enough)
+17:39:25 [LocCtrl] WATCHDOG silent=122525ms speed=0km/h — skip (not fast enough)
+17:39:26 [LocCtrl] WATCHDOG silent=123530ms speed=0km/h — skip (not fast enough)
+17:39:27 [LocCtrl] WATCHDOG silent=124533ms speed=0km/h — skip (not fast enough)
+17:39:28 [LocCtrl] WATCHDOG silent=125539ms speed=0km/h — skip (not fast enough)
+17:39:29 [LocCtrl] WATCHDOG silent=126543ms speed=0km/h — skip (not fast enough)
+17:39:30 [LocCtrl] WATCHDOG silent=127547ms speed=0km/h — skip (not fast enough)
+17:39:31 [LocCtrl] WATCHDOG silent=128550ms speed=0km/h — skip (not fast enough)
+17:39:32 [LocCtrl] WATCHDOG silent=129554ms speed=0km/h — skip (not fast enough)
+17:39:33 [LocCtrl] WATCHDOG silent=130557ms speed=0km/h — skip (not fast enough)
+17:39:34 [LocCtrl] WATCHDOG silent=131562ms speed=0km/h — skip (not fast enough)
+17:39:35 [LocCtrl] WATCHDOG silent=132567ms speed=0km/h — skip (not fast enough)
+17:39:36 [LocCtrl] WATCHDOG silent=133570ms speed=0km/h — skip (not fast enough)
+17:39:37 [LocCtrl] WATCHDOG silent=134573ms speed=0km/h — skip (not fast enough)
+17:39:38 [LocCtrl] WATCHDOG silent=135580ms speed=0km/h — skip (not fast enough)
+17:39:39 [LocCtrl] WATCHDOG silent=136585ms speed=0km/h — skip (not fast enough)
+17:39:40 [LocCtrl] WATCHDOG silent=137589ms speed=0km/h — skip (not fast enough)
+17:39:41 [LocCtrl] WATCHDOG silent=138592ms speed=0km/h — skip (not fast enough)
+17:39:43 [LocCtrl] WATCHDOG silent=140101ms speed=0km/h — skip (not fast enough)
+17:39:44 [LocCtrl] WATCHDOG silent=141103ms speed=0km/h — skip (not fast enough)
+17:39:45 [LocCtrl] WATCHDOG silent=142107ms speed=0km/h — skip (not fast enough)
+17:39:46 [LocCtrl] WATCHDOG silent=143110ms speed=0km/h — skip (not fast enough)
+17:39:47 [LocCtrl] WATCHDOG silent=144114ms speed=0km/h — skip (not fast enough)
+17:39:48 [LocCtrl] WATCHDOG silent=145119ms speed=0km/h — skip (not fast enough)
+17:39:49 [LocCtrl] WATCHDOG silent=146122ms speed=0km/h — skip (not fast enough)
+17:39:50 [LocCtrl] WATCHDOG silent=147126ms speed=0km/h — skip (not fast enough)
+17:39:51 [LocCtrl] WATCHDOG silent=148949ms speed=0km/h — skip (not fast enough)
+17:39:52 [LocCtrl] WATCHDOG silent=149953ms speed=0km/h — skip (not fast enough)
+17:39:53 [LocCtrl] WATCHDOG silent=150957ms speed=0km/h — skip (not fast enough)
+17:39:54 [LocCtrl] WATCHDOG silent=151962ms speed=0km/h — skip (not fast enough)
+17:39:55 [LocCtrl] WATCHDOG silent=152966ms speed=0km/h — skip (not fast enough)
+17:39:56 [LocCtrl] WATCHDOG silent=153971ms speed=0km/h — skip (not fast enough)
+17:39:57 [LocCtrl] WATCHDOG silent=154974ms speed=0km/h — skip (not fast enough)
+17:39:58 [LocCtrl] WATCHDOG silent=155978ms speed=0km/h — skip (not fast enough)
+17:39:59 [LocCtrl] WATCHDOG silent=156986ms speed=0km/h — skip (not fast enough)
+17:40:00 [LocCtrl] WATCHDOG silent=157990ms speed=0km/h — skip (not fast enough)
+17:40:01 [LocCtrl] WATCHDOG silent=158994ms speed=0km/h — skip (not fast enough)
+17:40:02 [LocCtrl] WATCHDOG silent=159998ms speed=0km/h — skip (not fast enough)
+17:40:03 [LocCtrl] WATCHDOG silent=161006ms speed=0km/h — skip (not fast enough)
+17:40:04 [LocCtrl] WATCHDOG silent=162010ms speed=0km/h — skip (not fast enough)
+17:40:05 [LocCtrl] WATCHDOG silent=163013ms speed=0km/h — skip (not fast enough)
+17:40:06 [LocCtrl] WATCHDOG silent=164018ms speed=0km/h — skip (not fast enough)
+17:40:07 [LocCtrl] WATCHDOG silent=165023ms speed=0km/h — skip (not fast enough)
+17:40:08 [LocCtrl] WATCHDOG silent=166028ms speed=0km/h — skip (not fast enough)
+17:40:09 [LocCtrl] WATCHDOG silent=167032ms speed=0km/h — skip (not fast enough)
+17:40:10 [LocCtrl] WATCHDOG silent=168035ms speed=0km/h — skip (not fast enough)
+17:40:11 [LocCtrl] WATCHDOG silent=169038ms speed=0km/h — skip (not fast enough)
+17:40:12 [LocCtrl] WATCHDOG silent=170042ms speed=0km/h — skip (not fast enough)
+17:40:13 [LocCtrl] WATCHDOG silent=171047ms speed=0km/h — skip (not fast enough)
+17:40:14 [LocCtrl] WATCHDOG silent=172051ms speed=0km/h — skip (not fast enough)
+17:40:15 [LocCtrl] WATCHDOG silent=173054ms speed=0km/h — skip (not fast enough)
+17:40:16 [LocCtrl] WATCHDOG silent=174058ms speed=0km/h — skip (not fast enough)
+17:40:17 [LocCtrl] WATCHDOG silent=175062ms speed=0km/h — skip (not fast enough)
+17:40:20 [LocCtrl] WATCHDOG silent=177651ms speed=0km/h — skip (not fast enough)
+17:40:21 [LocCtrl] WATCHDOG silent=178654ms speed=0km/h — skip (not fast enough)
+17:40:22 [LocCtrl] WATCHDOG silent=179658ms speed=0km/h — skip (not fast enough)
+17:40:23 [LocCtrl] WATCHDOG silent=180661ms speed=0km/h — skip (not fast enough)
+17:40:24 [LocCtrl] WATCHDOG silent=181664ms speed=0km/h — skip (not fast enough)
+17:40:26 [LocCtrl] WATCHDOG silent=183475ms speed=0km/h — skip (not fast enough)
+17:40:27 [LocCtrl] WATCHDOG silent=184692ms speed=0km/h — skip (not fast enough)
+17:40:28 [LocCtrl] WATCHDOG silent=185696ms speed=0km/h — skip (not fast enough)
+17:40:29 [LocCtrl] WATCHDOG silent=186699ms speed=0km/h — skip (not fast enough)
+17:40:30 [LocCtrl] WATCHDOG silent=187702ms speed=0km/h — skip (not fast enough)
+17:40:31 [LocCtrl] WATCHDOG silent=188705ms speed=0km/h — skip (not fast enough)
+17:40:33 [LocCtrl] WATCHDOG silent=190393ms speed=0km/h — skip (not fast enough)
+17:40:34 [LocCtrl] WATCHDOG silent=191397ms speed=0km/h — skip (not fast enough)
+17:40:35 [LocCtrl] WATCHDOG silent=192403ms speed=0km/h — skip (not fast enough)
+17:40:36 [LocCtrl] WATCHDOG silent=193408ms speed=0km/h — skip (not fast enough)
+17:40:37 [LocCtrl] WATCHDOG silent=194417ms speed=0km/h — skip (not fast enough)
+17:40:38 [LocCtrl] WATCHDOG silent=195422ms speed=0km/h — skip (not fast enough)
+17:40:39 [LocCtrl] WATCHDOG silent=196625ms speed=0km/h — skip (not fast enough)
+17:40:47 [LocCtrl] WATCHDOG silent=204614ms speed=0km/h — skip (not fast enough)
+17:40:48 [LocCtrl] WATCHDOG silent=205644ms speed=0km/h — skip (not fast enough)
+17:40:51 [LocCtrl] WATCHDOG silent=208934ms speed=0km/h — skip (not fast enough)
+17:40:52 [LocCtrl] WATCHDOG silent=209940ms speed=0km/h — skip (not fast enough)
+17:40:53 [LocCtrl] WATCHDOG silent=210944ms speed=0km/h — skip (not fast enough)
+17:40:54 [LocCtrl] WATCHDOG silent=211950ms speed=0km/h — skip (not fast enough)
+17:40:55 [LocCtrl] WATCHDOG silent=212953ms speed=0km/h — skip (not fast enough)
+17:40:56 [LocCtrl] WATCHDOG silent=213956ms speed=0km/h — skip (not fast enough)
+17:40:57 [LocCtrl] WATCHDOG silent=214960ms speed=0km/h — skip (not fast enough)
+17:40:58 [LocCtrl] WATCHDOG silent=215966ms speed=0km/h — skip (not fast enough)
+17:40:59 [LocCtrl] WATCHDOG silent=216974ms speed=0km/h — skip (not fast enough)
+17:41:00 [LocCtrl] WATCHDOG silent=217977ms speed=0km/h — skip (not fast enough)
+17:41:01 [LocCtrl] WATCHDOG silent=218982ms speed=0km/h — skip (not fast enough)
+17:41:02 [LocCtrl] WATCHDOG silent=219986ms speed=0km/h — skip (not fast enough)
+17:41:03 [LocCtrl] WATCHDOG silent=220993ms speed=0km/h — skip (not fast enough)
+17:41:04 [LocCtrl] WATCHDOG silent=221996ms speed=0km/h — skip (not fast enough)
+17:41:05 [LocCtrl] WATCHDOG silent=223000ms speed=0km/h — skip (not fast enough)
+17:41:09 [LocCtrl] WATCHDOG silent=226652ms speed=0km/h — skip (not fast enough)
+17:41:10 [LocCtrl] WATCHDOG silent=227668ms speed=0km/h — skip (not fast enough)
+17:41:11 [LocCtrl] WATCHDOG silent=228671ms speed=0km/h — skip (not fast enough)
+17:41:15 [LocCtrl] WATCHDOG silent=232182ms speed=0km/h — skip (not fast enough)
+17:41:16 [LocCtrl] WATCHDOG silent=233185ms speed=0km/h — skip (not fast enough)
+17:41:17 [LocCtrl] WATCHDOG silent=234189ms speed=0km/h — skip (not fast enough)
+17:41:18 [LocCtrl] WATCHDOG silent=235192ms speed=0km/h — skip (not fast enough)
+17:41:19 [LocCtrl] WATCHDOG silent=236218ms speed=0km/h — skip (not fast enough)
+17:41:21 [LocCtrl] WATCHDOG silent=238353ms speed=0km/h — skip (not fast enough)
+17:41:23 [LocCtrl] WATCHDOG silent=240616ms speed=0km/h — skip (not fast enough)
+17:41:24 [LocCtrl] WATCHDOG silent=241620ms speed=0km/h — skip (not fast enough)
+17:41:25 [LocCtrl] WATCHDOG silent=242625ms speed=0km/h — skip (not fast enough)
+17:41:26 [LocCtrl] WATCHDOG silent=243628ms speed=0km/h — skip (not fast enough)
+17:41:27 [LocCtrl] WATCHDOG silent=244631ms speed=0km/h — skip (not fast enough)
+17:41:29 [LocCtrl] WATCHDOG silent=246354ms speed=0km/h — skip (not fast enough)
+17:41:30 [LocCtrl] WATCHDOG silent=247358ms speed=0km/h — skip (not fast enough)
+17:41:31 [LocCtrl] WATCHDOG silent=248365ms speed=0km/h — skip (not fast enough)
+17:41:32 [LocCtrl] WATCHDOG silent=249371ms speed=0km/h — skip (not fast enough)
+17:41:33 [LocCtrl] WATCHDOG silent=250394ms speed=0km/h — skip (not fast enough)
+17:41:36 [LocCtrl] WATCHDOG silent=253384ms speed=0km/h — skip (not fast enough)
+17:41:37 [LocCtrl] WATCHDOG silent=254389ms speed=0km/h — skip (not fast enough)
+17:41:38 [LocCtrl] WATCHDOG silent=255393ms speed=0km/h — skip (not fast enough)
+17:41:39 [LocCtrl] WATCHDOG silent=256397ms speed=0km/h — skip (not fast enough)
+17:41:40 [LocCtrl] WATCHDOG silent=257401ms speed=0km/h — skip (not fast enough)
+17:41:41 [LocCtrl] WATCHDOG silent=258406ms speed=0km/h — skip (not fast enough)
+17:41:44 [LocCtrl] WATCHDOG silent=261107ms speed=0km/h — skip (not fast enough)
+17:41:45 [LocCtrl] WATCHDOG silent=262118ms speed=0km/h — skip (not fast enough)
+17:41:46 [LocCtrl] WATCHDOG silent=263126ms speed=0km/h — skip (not fast enough)
+17:41:47 [LocCtrl] WATCHDOG silent=264131ms speed=0km/h — skip (not fast enough)
+17:41:48 [LocCtrl] WATCHDOG silent=265134ms speed=0km/h — skip (not fast enough)
+17:41:49 [LocCtrl] WATCHDOG silent=266139ms speed=0km/h — skip (not fast enough)
+17:41:50 [LocCtrl] WATCHDOG silent=267145ms speed=0km/h — skip (not fast enough)
+17:41:51 [LocCtrl] WATCHDOG silent=268148ms speed=0km/h — skip (not fast enough)
+17:41:52 [LocCtrl] WATCHDOG silent=269151ms speed=0km/h — skip (not fast enough)
+17:41:53 [LocCtrl] WATCHDOG silent=270159ms speed=0km/h — skip (not fast enough)
+20:04:13 [LocCtrl] WATCHDOG silent=8810123ms speed=0km/h — skip (not fast enough)
+20:04:14 [LocCtrl] WATCHDOG silent=8811170ms speed=0km/h — skip (not fast enough)
+20:04:14 [LocCtrl] #1 lat=34.409262 lon=132.452472 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=8m age=1632ms brg=225 | dPos=-1.0m dSpd=-1.00 posCh=true spdCh=true stale=0ms frozen=false fast=false drift=0.0m lost=false
+20:04:14 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:14 [LocCtrl] #2 lat=34.409270 lon=132.452455 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=7m age=1150ms brg=225 | dPos=1.8m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.8m lost=false
+20:04:14 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:16 [LocCtrl] #3 lat=34.409288 lon=132.452452 raw=0.2km/h filt=0.0 good=0.0(prev=0.0) acc=7m age=678ms brg=225 | dPos=2.0m dSpd=0.04 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.0m lost=false
+20:04:16 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:18 [LocCtrl] #4 lat=34.409299 lon=132.452453 raw=0.2km/h filt=0.1 good=0.0(prev=0.0) acc=6m age=1304ms brg=225 | dPos=1.3m dSpd=0.00 posCh=false spdCh=false stale=2649ms frozen=false fast=false drift=1.3m lost=false
+20:04:18 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:18 [LocCtrl] #5 lat=34.409306 lon=132.452457 raw=0.5km/h filt=0.1 good=0.0(prev=0.0) acc=5m age=364ms brg=125 | dPos=2.1m dSpd=0.08 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.1m lost=false
+20:04:18 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:19 [LocCtrl] #6 lat=34.409311 lon=132.452458 raw=0.3km/h filt=0.1 good=0.0(prev=0.0) acc=5m age=38ms brg=225 | dPos=0.6m dSpd=0.06 posCh=false spdCh=false stale=655ms frozen=false fast=false drift=0.6m lost=false
+20:04:19 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:20 [LocCtrl] #7 lat=34.409319 lon=132.452455 raw=0.1km/h filt=0.1 good=0.0(prev=0.0) acc=5m age=50ms brg=225 | dPos=1.4m dSpd=0.09 posCh=false spdCh=false stale=1690ms frozen=false fast=false drift=1.4m lost=false
+20:04:20 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:21 [LocCtrl] #8 lat=34.409332 lon=132.452460 raw=0.1km/h filt=0.1 good=0.0(prev=0.0) acc=5m age=68ms brg=225 | dPos=2.9m dSpd=0.10 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.9m lost=false
+20:04:21 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:22 [LocCtrl] #9 lat=34.409344 lon=132.452464 raw=0.1km/h filt=0.1 good=0.0(prev=0.0) acc=5m age=50ms brg=225 | dPos=1.4m dSpd=0.01 posCh=false spdCh=false stale=1000ms frozen=false fast=false drift=1.4m lost=false
+20:04:22 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:23 [LocCtrl] #10 lat=34.409352 lon=132.452465 raw=0.1km/h filt=0.1 good=0.0(prev=0.0) acc=5m age=121ms brg=225 | dPos=2.3m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.3m lost=false
+20:04:23 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:24 [LocCtrl] #11 lat=34.409361 lon=132.452465 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=80ms brg=225 | dPos=1.1m dSpd=0.01 posCh=false spdCh=false stale=980ms frozen=false fast=false drift=1.1m lost=false
+20:04:24 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:25 [LocCtrl] #12 lat=34.409370 lon=132.452458 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=148ms brg=225 | dPos=2.1m dSpd=0.01 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=2.1m lost=false
+20:04:25 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:26 [LocCtrl] #13 lat=34.409376 lon=132.452453 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=66ms brg=225 | dPos=0.8m dSpd=0.01 posCh=false spdCh=false stale=928ms frozen=false fast=false drift=0.8m lost=false
+20:04:26 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:27 [LocCtrl] #14 lat=34.409381 lon=132.452450 raw=0.1km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=303ms brg=225 | dPos=1.5m dSpd=0.01 posCh=false spdCh=false stale=2201ms frozen=false fast=false drift=1.5m lost=false
+20:04:27 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:28 [LocCtrl] #15 lat=34.409384 lon=132.452449 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=90ms brg=225 | dPos=1.8m dSpd=0.00 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.8m lost=false
+20:04:28 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:29 [LocCtrl] #16 lat=34.409387 lon=132.452446 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=151ms brg=225 | dPos=0.4m dSpd=0.00 posCh=false spdCh=false stale=1079ms frozen=false fast=false drift=0.4m lost=false
+20:04:29 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:30 [LocCtrl] #17 lat=34.409390 lon=132.452447 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=39ms brg=225 | dPos=0.7m dSpd=0.01 posCh=false spdCh=false stale=1952ms frozen=false fast=false drift=0.7m lost=false
+20:04:30 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:31 [LocCtrl] #18 lat=34.409394 lon=132.452447 raw=0.0km/h filt=0.1 good=0.0(prev=0.0) acc=4m age=56ms brg=225 | dPos=1.1m dSpd=0.01 posCh=false spdCh=false stale=2976ms frozen=false fast=false drift=1.1m lost=false
+20:04:31 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:32 [LocCtrl] #19 lat=34.409396 lon=132.452447 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=4m age=87ms brg=225 | dPos=1.3m dSpd=0.01 posCh=false spdCh=false stale=3991ms frozen=true fast=false drift=1.3m lost=false
+20:04:32 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:33 [LocCtrl] #20 lat=34.409397 lon=132.452446 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=4m age=67ms brg=225 | dPos=1.4m dSpd=0.01 posCh=false spdCh=false stale=4973ms frozen=true fast=false drift=1.4m lost=false
+20:04:33 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:35 [LocCtrl] #21 lat=34.409397 lon=132.452444 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=4m age=511ms brg=225 | dPos=1.5m dSpd=0.01 posCh=false spdCh=false stale=6398ms frozen=true fast=false drift=1.5m lost=false
+20:04:35 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:35 [LocCtrl] #22 lat=34.409397 lon=132.452442 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=4m age=85ms brg=225 | dPos=1.5m dSpd=0.00 posCh=true spdCh=false stale=0ms frozen=false fast=false drift=1.5m lost=false
+20:04:35 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:36 [LocCtrl] #23 lat=34.409398 lon=132.452441 raw=0.0km/h filt=0.0 good=0.0(prev=0.0) acc=4m age=225ms brg=225 | dPos=0.2m dSpd=0.00 posCh=false spdCh=false stale=1145ms frozen=false fast=false drift=0.2m lost=false
+20:04:36 [LocCtrl] ACTION=GPS_OK mapUpdate spd=0km/h total=821373m moving=true
+20:04:37 [Weather] Lấy dữ liệu thời tiết tọa độ: 34.40925979614258,132.4524688720703
